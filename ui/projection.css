@@ -8,8 +8,6 @@
 .scenarioDisclaimer,
 .projectionReview h2,
 .projectionReview > div,
-.compareToggle,
-.comparisonNote,
 .bandNote {
   display: flex;
   align-items: center;
@@ -258,9 +256,6 @@
 .yearReadout i.pathLine {
   border-top: 3px dotted #ab611f;
 }
-.yearReadout i.beforeLine {
-  border-top: 2px dashed #455f8b;
-}
 .yearReadout dd {
   font-size: 21px;
   letter-spacing: -0.037em;
@@ -304,8 +299,7 @@
 .scenarioFooter summary::-webkit-details-marker {
   display: none;
 }
-.scenarioFooter details[open] summary svg:last-child,
-.compareToggle[aria-expanded="true"] svg:last-child {
+.scenarioFooter details[open] summary svg:last-child {
   transform: rotate(180deg);
 }
 .annualTable summary {
@@ -394,90 +388,6 @@
   font-size: 13px;
   white-space: nowrap;
 }
-.comparison {
-  border-top: 1px solid #dce7e0;
-  margin-top: 17px;
-  padding-top: 10px;
-}
-.afterBox {
-  scroll-margin-top: 16px;
-}
-.afterBox:has(.compareToggle[aria-expanded="true"]) > :is(.previewLabel, .miniAction, .after) {
-  display: none;
-}
-.comparison:has(.compareToggle[aria-expanded="true"]) {
-  border-top: none;
-  margin-top: 0;
-  padding-top: 0;
-}
-.compareToggle {
-  color: #075d4b;
-  gap: 7px;
-  font-size: 13.5px;
-  font-weight: 650;
-  min-height: 32px;
-  width: 100%;
-}
-.compareToggle svg:last-child {
-  margin-left: auto;
-}
-.comparisonNote {
-  font-size: 12px;
-  color: #4a6158;
-  line-height: 1.5;
-  gap: 7px;
-  align-items: flex-start;
-  margin-top: 7px;
-}
-.comparisonNote svg {
-  margin-top: 2px;
-}
-.scenarioView.isDraft {
-  display: block;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 13px;
-  padding: 12px 13px 9px;
-  margin-top: 12px;
-}
-.isDraft .yearReadout {
-  padding: 10px 0 0;
-  border: none;
-  border-radius: 0;
-  border-top: 1px solid var(--border);
-  background: none;
-  margin-top: 8px;
-}
-.isDraft .yearReadout dl {
-  gap: 8px;
-  margin: 8px 0 4px;
-}
-.isDraft .yearReadout dl div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 3px;
-}
-.isDraft .yearReadout dd {
-  font-size: 14px;
-  margin: 0;
-}
-.isDraft .yearReadout dt,
-.isDraft .projUnit {
-  font-size: 12px;
-}
-.isDraft .projPlot text {
-  font-size: 11px;
-}
-.isDraft .yearStepper button {
-  height: 29px;
-  width: 31px;
-}
-.isDraft .yearStepper select {
-  font-size: 14px;
-  height: 29px;
-}
 @media (max-width: 900px) {
   .scenarioView {
     gap: 16px;
@@ -524,12 +434,12 @@
   .projTotal {
     font-size: 27px;
   }
-  .scenarioView:not(.isDraft) .yearReadout dl {
+  .scenarioView .yearReadout dl {
     margin: 12px 0;
     gap: 11px;
     grid-template-columns: 1fr 1fr;
   }
-  .scenarioView:not(.isDraft) .yearReadout dd {
+  .scenarioView .yearReadout dd {
     margin-left: 0;
     font-size: 17px;
   }
@@ -566,7 +476,7 @@
   .scenarioFooter {
     padding: 0 14px;
   }
-  .scenarioView:not(.isDraft) .yearReadout dl {
+  .scenarioView .yearReadout dl {
     grid-template-columns: 1fr;
     gap: 8px;
   }
@@ -580,9 +490,6 @@
   .yearReadout dd {
     font-size: 16px;
     margin: 0;
-  }
-  .isDraft .yearReadout dd {
-    font-size: 13px;
   }
   .staffTabs {
     gap: 14px;

@@ -5,7 +5,7 @@ Residents can look up their city, check which climate actions have started and s
 ## Try the product
 
 - **Residents** can search for a city or region, choose **View climate report**, filter by status or sector, and open an action to see how the estimates work. The welcome page links to short explanations of climate actions and greenhouse gases.
-- **City admins** sign in at `/login`. They can set targets, import text, add or edit actions, and compare annual scenarios for their city. Try **Tram line · 2029** under **Try a sample**, then **Review action → Compare projections**. Cancel to discard the draft.
+- **City admins** sign in at `/login`. They can set targets, import text, add or edit actions, and compare annual scenarios for their city. Select **Solar panels** under **Try a sample**, then **Review action**. The impact card compares the current plan with the proposed change. For Riverside, 1,200 additional tonnes per year would move coverage from 10% to 10.5% if there is no overlap. Cancel to discard the draft. The separate **Emissions projection** tab shows the yearly scenario.
 - **Super admins** can switch cities, register new ones and manage ordinary staff accounts. Account changes revoke existing sessions. A super admin provisions each city admin with a unique password and shares it privately. There is no public registration.
 
 With the optional fictional data, Greenville in North Valley has six actions, Riverside has two, and Greenville in South Valley has none. Without seed data the first super admin creates a city before entering actions.
@@ -65,6 +65,14 @@ npm start -- --hostname 127.0.0.1 --port 3498
 ```
 
 Run `npm run test:e2e` in another terminal against a disposable seeded local database. Use `CHROME_PATH` to select a Chrome executable. The flow publishes, edits and removes a temporary action and reassigns the example account before restoring it. Database access tests roll back their transaction.
+
+### Public accessibility checks
+
+Run `npm run test:a11y` against the seeded app after the editing tests finish. It uses Chrome, Playwright and axe-core to check public pages, empty states, keyboard navigation, city search, dialogs, filters, high contrast and reflow at 640 and 320 CSS pixels. The end-to-end suite also checks the admin impact card with individual estimates and ranges.
+
+For a manual pass, use NVDA with Chrome or VoiceOver with Safari. Start with the skip link, search for a nonexistent city, then choose Greenville in North Valley. Confirm that the selected region is announced and Tab reaches **View climate report**. Check the page title, sector amounts and action stages. Open the calculation dialog, press Escape and confirm that focus returns to the triggering button. Check result counts when filtering and clearing filters. Repeat at 200% and 400% zoom, with high contrast enabled, and check text against illustrations. Automated scans alone cannot establish accessibility conformance.
+
+### Extraction checks
 
 The Python evaluator uses eight synthetic paragraphs. It defaults to local rules. To evaluate a real model, supply the server key in the process environment and run `python evals/check.py --live`. This makes eight provider requests and counts fallback responses as failures.
 

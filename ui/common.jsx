@@ -1,6 +1,4 @@
-import { countsTowardTarget } from "../src/coverage";
-
-import React, { useContext, useRef, useEffect } from "react";
+import React, { useContext, useRef, useLayoutEffect } from "react";
 import {
   Bike,
   Lightbulb,
@@ -13,23 +11,15 @@ import {
 import { sectors, statusNames, fold } from "./model.jsx";
 
 export const Context = React.createContext();
-export function Effect({ a }) {
-  const { m } = useApp();
-  if (!countsTowardTarget(a.year, m.year))
-    return (
-      <>
-        Starts after {m.year}. This action is listed publicly and excluded from
-        the {m.year} plan totals.
-      </>
-    );
+export const useApp = () => useContext(Context);
+export function TonnesCO2() {
   return (
-    <>
-      This estimate counts toward the {m.year} plan. Changing the status alone
-      keeps the plan’s potential unchanged.
-    </>
+    <small>
+      <span aria-hidden="true">t CO₂</span>
+      <span className="sr">tonnes of carbon dioxide</span>
+    </small>
   );
 }
-export const useApp = () => useContext(Context);
 export function Status({ value }) {
   const Icon = [CircleDashed, Clock3, CircleCheck][value];
   if (!Icon) return null;
@@ -109,14 +99,17 @@ export function Dialog({
   const { failure, loading } = useContext(Context) ?? {};
   const d = useRef();
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const dialog = d.current;
+    const trigger = document.activeElement;
     dialog.showModal();
     const old = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       dialog.close();
       document.body.style.overflow = old;
+      if (trigger instanceof HTMLElement && trigger.isConnected)
+        trigger.focus({ preventScroll: true });
     };
   }, []);
   return (

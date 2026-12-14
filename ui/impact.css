@@ -1,0 +1,599 @@
+.variantC .reviewDialog {
+  width: min(1060px, calc(100% - 44px));
+  max-height: calc(100dvh - 28px);
+  border-radius: 21px;
+}
+.reviewDialog::backdrop {
+  background: #102e2861;
+  backdrop-filter: blur(4px);
+}
+.reviewDialog .modalhead {
+  padding: 21px 27px 20px;
+  align-items: flex-start;
+}
+.reviewDialog .modalhead h2 {
+  font-size: 24px;
+  line-height: 1.18;
+  margin: 0;
+}
+.reviewDialog .modalhead p {
+  margin-top: 5px;
+  color: #536a64;
+}
+.variantC .reviewBody.split {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.reviewDialog .together {
+  gap: 20px;
+  background: #f5f8f6;
+  padding: 22px 25px;
+}
+.reviewDialog .together h3,
+.reviewHeading h3 {
+  font-size: 16px;
+  letter-spacing: -0.024em;
+  font-weight: 670;
+}
+.reviewDialog .together .srcQuote {
+  font-size: 14px;
+  line-height: 1.53;
+  color: #2f4b42;
+  margin: 10px 0 9px;
+}
+.reviewDialog .srcQuote mark {
+  padding: 0.04em 0.14em;
+  background: #ffedb9;
+}
+.reviewDialog .together .private {
+  color: #4b655d;
+}
+.reviewDialog .formFields {
+  padding: 22px 27px;
+  gap: 19px;
+  width: 100%;
+}
+.reviewHeading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 28px;
+}
+.reviewHeading .secicon {
+  width: 31px;
+  height: 31px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.reviewHeading .secicon svg {
+  width: 19px;
+  height: 19px;
+}
+.reviewHeading .link {
+  font-size: 13px;
+}
+.reviewDialog .formFields small {
+  color: #4a655d;
+}
+.reviewDialog .fieldpair.amounts {
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+}
+.reviewDialog .overlapNote {
+  background: #fff9ed;
+  border: 1px solid #f3dfb7;
+  padding: 13px 14px 14px;
+  display: flex;
+  gap: 10px;
+  border-radius: 12px;
+  color: #89520e;
+}
+.overlapNote svg {
+  margin-top: 1px;
+  color: #ab660f;
+}
+.overlapNote h4 {
+  font-size: 14px;
+  line-height: 1.34;
+  margin: 0;
+  font-weight: 660;
+  letter-spacing: -0.012em;
+}
+.overlapNote p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #714b1b;
+  margin-top: 4px;
+  text-wrap: pretty;
+}
+.reviewDialog .reviewDetails {
+  font-size: 13px;
+  margin-top: -2px;
+}
+.reviewDetails summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 640;
+  color: var(--brand);
+  cursor: pointer;
+  width: fit-content;
+  max-width: 100%;
+  list-style: none;
+}
+.reviewDetails summary::-webkit-details-marker {
+  display: none;
+}
+.reviewDetails summary:after {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  transform: rotate(45deg);
+  margin: -3px 0 0 3px;
+}
+.reviewDetails[open] summary:after {
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+.reviewDetails p {
+  margin-top: 9px;
+  color: #435f55;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.reviewDialog .impactBox {
+  overflow: hidden;
+  border: 1px solid #cce1d6;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 2px 3px #0d523106;
+}
+.impactLead {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(103deg, #e4f6ec 12%, #dbf2e9 63%, #c2ebe6);
+  padding: 17px 19px 16px;
+}
+.impactLead .scene {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: auto;
+  width: 40%;
+  max-width: 192px;
+  z-index: -1;
+}
+.impactLead h3 {
+  color: #143f35;
+}
+.impactAmount {
+  font-size: 40px;
+  font-weight: 720;
+  color: #056649;
+  line-height: 1.13;
+  margin: 10px 0 2px;
+  letter-spacing: -0.055em;
+  overflow-wrap: anywhere;
+}
+.impactAmount.long {
+  font-size: 28px;
+}
+.reviewDialog .modalhead h2:focus {
+  outline: none;
+}
+.impactBox {
+  container-type: inline-size;
+}
+@container (max-width:360px) {
+  .impactLead .scene {
+    width: 29%;
+  }
+}
+@container (max-width:315px) {
+  .impactLead .scene {
+    display: none;
+  }
+}
+@container (max-width:425px) {
+  .impactLead .impactAmount.long {
+    font-size: 19px;
+  }
+}
+@container (max-width:355px) {
+  .impactLead .impactAmount.long {
+    font-size: 16px;
+  }
+}
+.unitPhrase {
+  font-size: 15.5px;
+  color: #104f40;
+  letter-spacing: -0.02em;
+  font-weight: 635;
+  line-height: 1.35;
+}
+.impactLead p {
+  font-size: 12.5px;
+  color: #48665b;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+.compareBody {
+  padding: 17px 19px;
+}
+.coverHeading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.coverHeading h4 {
+  font-size: 14.5px;
+  font-weight: 660;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.coverHeading .delta {
+  color: #056346;
+  background: #e4f5ec;
+  font-size: 12.5px;
+  letter-spacing: -0.015em;
+  border-radius: 7px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 655;
+}
+.coverHeading .delta.unchanged {
+  color: #465f56;
+  background: #f0f4f2;
+}
+.coverHeading .delta.decreased {
+  color: #944909;
+  background: #fff5de;
+}
+.coverageRows {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 15px;
+  row-gap: 11px;
+  margin: 14px 0 18px;
+}
+.coverageRow {
+  display: contents;
+}
+.coverageRow span {
+  font-size: 13px;
+  font-weight: 500;
+  color: #405950;
+}
+.coverageRow strong {
+  text-align: right;
+  color: #3d594f;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 670;
+}
+.coverageRow.proposed span,
+.coverageRow.proposed strong {
+  color: #076548;
+  font-weight: 680;
+}
+.coverageRow.proposed strong {
+  font-size: 16px;
+}
+.progressLine {
+  height: 11px;
+  border-radius: 30px;
+  background: #e8eeeb;
+  overflow: hidden;
+  display: flex;
+}
+.progressLine i {
+  height: 100%;
+  background: #79938c;
+}
+.progressLine i:last-child {
+  border-radius: 0 10px 10px 0;
+}
+.proposed .progressLine i {
+  background: #07885f;
+}
+.progressLine i.uncertainty {
+  background: repeating-linear-gradient(
+    115deg,
+    #bfd4cc 0px 3px,
+    #76978d 3px 5px
+  );
+}
+.proposed .progressLine i.uncertainty {
+  background: repeating-linear-gradient(
+    115deg,
+    #ade5cc 0px 3px,
+    #07885f 3px 5px
+  );
+}
+.impactTable {
+  border-collapse: collapse;
+  width: 100%;
+  border-top: 1px solid #dce8e1;
+  table-layout: fixed;
+  color: #354e45;
+  letter-spacing: -0.008em;
+}
+.impactTable thead th {
+  font-size: 12px;
+  color: #557066;
+  padding: 12px 0 3px;
+  font-weight: 540;
+}
+.impactTable :is(th, td) {
+  text-align: right;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.impactTable th:first-child {
+  text-align: left;
+  width: 40%;
+}
+.impactTable tbody th {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 0 0;
+}
+.impactTable td {
+  font-size: 14px;
+  font-weight: 560;
+  font-variant-numeric: tabular-nums;
+  padding: 7px 0 0 4px;
+}
+.impactTable td:last-child,
+.impactTable th:last-child:not(:first-child) {
+  color: #056549;
+  font-weight: 685;
+}
+.compareBody .rangeCaption,
+.compareBody .afterDeadline {
+  font-size: 12px;
+  color: #4f635b;
+  margin-top: 10px;
+}
+.compareBody .afterDeadline {
+  color: #805015;
+}
+.reviewDialog .modalfoot {
+  padding: 15px 26px;
+  align-items: center;
+  gap: 10px;
+}
+.reviewDialog .modalfoot .btn {
+  min-height: 41px;
+}
+@media (max-height: 800px) and (min-width: 801px) {
+  .reviewDialog .modalhead {
+    padding: 15px 24px 14px;
+  }
+  .reviewDialog .modalhead h2 {
+    font-size: 22px;
+  }
+  .reviewDialog .modalhead p {
+    margin-top: 4px;
+  }
+  .reviewDialog .together {
+    gap: 14px;
+    padding: 16px 22px 18px;
+  }
+  .reviewDialog .together .srcQuote {
+    margin: 7px 0;
+  }
+  .impactLead {
+    padding: 14px 17px;
+  }
+  .impactAmount {
+    font-size: 35px;
+    margin-top: 6px;
+  }
+  .impactLead .scene {
+    max-width: 170px;
+  }
+  .compareBody {
+    padding: 14px 17px 15px;
+  }
+  .coverageRows {
+    margin: 11px 0 14px;
+    row-gap: 9px;
+  }
+  .reviewDialog .formFields {
+    gap: 16px;
+    padding: 18px 24px;
+  }
+  .reviewDialog .modalfoot {
+    padding: 12px 24px;
+  }
+}
+@media (min-width: 801px) and (max-width: 980px) {
+  .variantC .reviewDialog {
+    width: calc(100% - 22px);
+  }
+  .reviewDialog .together {
+    padding: 17px;
+  }
+  .reviewDialog .formFields {
+    padding: 17px;
+  }
+  .reviewDialog .fieldpair.amounts {
+    gap: 10px;
+  }
+  .impactLead .scene {
+    width: 34%;
+  }
+  .compareBody {
+    padding: 14px;
+  }
+  .coverHeading h4 {
+    font-size: 14px;
+  }
+  .coverHeading .delta {
+    font-size: 12px;
+  }
+  .impactTable th:first-child {
+    width: 38%;
+  }
+}
+@media (max-width: 800px) {
+  .variantC .reviewDialog {
+    width: min(600px, calc(100% - 16px));
+    max-height: calc(100dvh - 16px);
+    border-radius: 16px;
+  }
+  .reviewDialog .modalhead {
+    padding: 17px;
+  }
+  .reviewDialog .modalhead h2 {
+    font-size: 21px;
+  }
+  .reviewDialog .modalhead p {
+    font-size: 13px;
+  }
+  .reviewDialog .formFields {
+    padding: 18px;
+    gap: 16px;
+  }
+  .reviewDialog .afterBox {
+    order: 0;
+    padding: 0 16px 17px;
+    border-top: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .reviewDialog .together .sourceSection {
+    border-bottom: 0;
+  }
+  .reviewDialog .formFields {
+    order: 1;
+  }
+  .reviewDialog .modalfoot {
+    padding: 11px 16px;
+  }
+  .reviewDialog .reviewHeading {
+    margin-bottom: -4px;
+  }
+  .impactLead {
+    padding: 15px;
+  }
+  .impactLead .scene {
+    width: 34%;
+  }
+  .impactLead .impactAmount {
+    font-size: 34px;
+  }
+  .impactLead .impactAmount.long {
+    font-size: 24px;
+  }
+  .compareBody {
+    padding: 16px 14px;
+  }
+  .coverHeading h4 {
+    font-size: 14px;
+  }
+  .coverHeading .delta {
+    font-size: 12px;
+  }
+  .coverageRows {
+    column-gap: 10px;
+  }
+  .reviewDialog .reviewDetails {
+    margin-top: 0;
+  }
+  .impactTable thead th {
+    font-size: 11.5px;
+  }
+  .impactTable tbody th {
+    font-size: 12.5px;
+  }
+  .impactTable td {
+    font-size: 13.5px;
+  }
+  .reviewDialog .fieldpair.amounts {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+@media (max-width: 545px) {
+  .reviewDialog .formFields {
+    padding: 16px 14px;
+  }
+  .reviewDialog .afterBox {
+    padding: 0 14px 14px;
+  }
+  .impactLead .scene {
+    width: 32%;
+  }
+  .coverageRows.twoBounds {
+    grid-template-columns: 1fr auto;
+  }
+  .twoBounds .progressLine {
+    grid-column: 1/-1;
+    order: 0;
+  }
+  .twoBounds .coverageRow {
+    display: grid;
+    grid-column: 1/-1;
+    grid-template-columns: 1fr auto;
+    row-gap: 6px;
+  }
+  .twoBounds .coverageRow strong {
+    grid-area: 1/2;
+  }
+  .impactLead .unitPhrase {
+    font-size: 14px;
+  }
+  .impactLead p {
+    font-size: 12px;
+  }
+  .impactTable th:first-child {
+    width: 37%;
+  }
+  .impactTable td,
+  .impactTable th:not(:first-child) {
+    padding-left: 5px;
+  }
+}
+@media (max-width: 385px) {
+  .impactLead .scene {
+    display: none;
+  }
+  .coverageRows {
+    column-gap: 9px;
+  }
+  .reviewDialog .fieldpair.amounts {
+    grid-template-columns: 1fr;
+  }
+  .reviewDialog .fieldpair {
+    gap: 9px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reviewDialog .fieldpair select {
+    padding-left: 8px;
+    padding-right: 23px;
+    font-size: 13px;
+  }
+  .reviewDialog .modalfoot {
+    padding-inline: 10px;
+    gap: 6px;
+  }
+  .reviewDialog .modalfoot .btn {
+    padding: 0 10px;
+  }
+  .impactTable tbody th,
+  .impactTable td {
+    font-size: 12px;
+  }
+}

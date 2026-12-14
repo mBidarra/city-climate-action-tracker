@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import {
   Search,
   X,
@@ -7,7 +7,7 @@ import {
   ArrowDownRight,
   CircleHelp,
 } from "lucide-react";
-import { useApp, Select, Status } from "./common.jsx";
+import { useApp, Select, Status, TonnesCO2 } from "./common.jsx";
 import { sectors, statusNames, fold } from "./model.jsx";
 import { ActionSymbol } from "./icons.jsx";
 import { span, estimate } from "./format.js";
@@ -53,7 +53,7 @@ function PublicList({ items }) {
                   }
                 </span>
                 <b>
-                  {estimate(a)} <small>t CO₂</small>
+                  {estimate(a)} <TonnesCO2 />
                 </b>
               </span>
               <span className="expandIcon">
@@ -153,7 +153,11 @@ export function Catalog() {
   const n = items.length;
   const filtered = !!(f.s || f.st || f.q);
 
-  const reset = () => setFilter({ q: "", s: "", st: "" });
+  const all = useRef(null);
+  const reset = () => {
+    setFilter({ q: "", s: "", st: "" });
+    all.current?.focus();
+  };
   return (
     <section
       className="catalog publicCat"
@@ -174,6 +178,7 @@ export function Catalog() {
             return (
               <button
                 className="stageFilter"
+                ref={i === 0 ? all : undefined}
                 key={title}
                 aria-pressed={f.st === st}
                 onClick={() => set("st", st)}
@@ -193,9 +198,12 @@ export function Catalog() {
           />
         </div>
       </div>
+      <span className="sr" role="status" aria-atomic="true">
+        {filtered ? "Matching actions" : "All actions"} {n}
+      </span>
       {filtered && (
         <div className="results">
-          <span role="status">
+          <span>
             {n} {n === 1 ? "result" : "results"}
           </span>
           <button className="link" onClick={reset}>

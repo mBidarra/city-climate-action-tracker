@@ -21,7 +21,6 @@ export function HomePage({ cities, report }) {
   );
   return (
     <ResidentView
-      key={report?.id || 0}
       finder={finder}
       calculated={summary}
       city={report ? city : null}

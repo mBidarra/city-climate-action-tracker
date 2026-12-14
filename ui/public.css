@@ -9,9 +9,28 @@
   outline-offset: 4px;
   border-radius: 4px;
 }
-.resident main:focus,
-.publicCat:focus {
-  outline: none;
+.resident .skipLink {
+  position: fixed;
+  z-index: 1200;
+  left: 12px;
+  top: 10px;
+  padding: 12px 16px;
+  background: white;
+  border-radius: 6px;
+  font-weight: 650;
+  transform: translateY(-150%);
+}
+.resident .skipLink:focus {
+  transform: none;
+}
+.resident main,
+.publicCat {
+  scroll-margin-top: 1rem;
+}
+.resident main:focus-visible,
+.publicCat:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
 }
 .resident nav a {
   font-weight: 620;
@@ -525,5 +544,69 @@
   }
   .pointField .toggleRange {
     min-height: 26px;
+  }
+}
+
+@media (forced-colors: active) {
+  .resident :is(a, button, input, select, .select2-selection):focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+  .resident :is(button[aria-pressed="true"], nav a[aria-current="page"]) {
+    text-decoration: underline;
+    border-bottom: 3px solid Highlight;
+  }
+  .resident .select2-results__option--highlighted[aria-selected] {
+    color: HighlightText;
+    background: Highlight;
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  .resident .ring circle {
+    stroke: CanvasText;
+  }
+  .resident .ring .gapRing {
+    stroke: GrayText;
+  }
+  .resident :is(.scenarioBar, .track),
+  .impactBox .progressLine {
+    border: 1px solid CanvasText;
+  }
+  .resident .scenarioBar i,
+  .resident .track > div,
+  .impactBox .progressLine i {
+    forced-color-adjust: none;
+    background: CanvasText !important;
+  }
+  .impactBox .progressLine .uncertainty {
+    background: repeating-linear-gradient(
+      115deg,
+      Canvas 0 3px,
+      CanvasText 3px 5px
+    ) !important;
+  }
+  .resident .stageTrack i {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+  .resident .stageTrack .stage0 {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+  .resident .stageTrack .stage1 {
+    background: repeating-linear-gradient(
+      115deg,
+      Canvas 0 3px,
+      CanvasText 3px 5px
+    );
+  }
+  .resident .ring path {
+    stroke: Canvas;
+  }
+  .resident .select2-results__option--highlighted[aria-selected] {
+    forced-color-adjust: none;
+  }
+  .resident :is(.welcomeCity, .hero) > svg {
+    display: none;
   }
 }

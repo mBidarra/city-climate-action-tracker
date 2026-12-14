@@ -1,6 +1,7 @@
 const { chromium } = require("playwright-core");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const audit = require("./axe.cjs");
 const base = process.env.TEST_ORIGIN || "http://127.0.0.1:3498";
 const local = ["127.0.0.1", "localhost"].includes(new URL(base).hostname);
 if (local && !process.env.ADMIN_EMAIL) process.loadEnvFile(".env");
@@ -102,13 +103,14 @@ const run = async () => {
       await city.click(".paste .primary");
       await city.waitForSelector(".reviewDialog");
       await city.fill("[name=title]", label);
-      await city.click(".compareToggle");
-      assert.match(await city.innerText(".projectedValue"), /346,000–354,000/);
+      assert.match(await city.innerText(".impactTable"), /346,000–354,000/);
+      await audit(city, "Range impact");
       await city.click("dialog .primary");
       await city.getByText(label, { exact: true }).first().waitFor();
       await city.reload({ waitUntil: "networkidle" });
       await city.getByText(label, { exact: true }).first().click();
       assert.match(await city.innerText(".srcQuote"), /tram line/);
+      assert.equal(await city.innerText(".delta"), "No change");
       await city.fill("[name=title]", label + " edited");
       await city.click("dialog .primary");
       await city
@@ -141,6 +143,43 @@ const run = async () => {
     await pick(lead, "Riverside");
     await lead.waitForSelector(".trow");
     await lead.waitForURL(/city=2/);
+    if (local) {
+      await lead.selectOption(".samples select", "2");
+      await lead.click(".paste .primary");
+      await lead.waitForSelector(".impactTable");
+      assert.equal(await lead.innerText(".impactAmount"), "1,200");
+      assert.match(await lead.innerText(".delta"), /\+0\.5 percentage points/);
+      assert.deepEqual(
+        await lead.locator(".coverageRow strong").allTextContents(),
+        ["10%", "10.5%"],
+      );
+      assert.deepEqual(
+        await lead.locator(".impactTable td").allTextContents(),
+        ["24,000", "25,200", "216,000", "214,800"],
+      );
+      await audit(lead, "Action impact");
+      await snapshot(lead, "impact");
+      await lead.setViewportSize({ width: 320, height: 680 });
+      assert.ok(
+        await lead
+          .locator(".reviewDialog")
+          .evaluate((d) => d.scrollWidth <= d.clientWidth + 1),
+      );
+      await lead.setViewportSize({ width: 1366, height: 900 });
+      await lead.selectOption(".reviewDialog [name=status]", "0");
+      assert.equal(await lead.innerText(".proposed strong"), "10.5%");
+      await lead.fill(".reviewDialog [name=year]", "2041");
+      await lead.waitForSelector(".afterDeadline");
+      assert.equal(await lead.innerText(".delta"), "No change");
+      assert.equal(await lead.innerText(".proposed strong"), "10%");
+      await lead.fill(".reviewDialog [name=year]", "");
+      assert.equal(await lead.locator(".impactTable").count(), 0);
+      await lead.keyboard.press("Escape");
+      await lead.waitForSelector(".reviewDialog", { state: "detached" });
+      console.log(
+        "Impact card, annual figures, status and target-year boundary passed.",
+      );
+    }
     await lead.click(".tab-projection");
     assert.match(await lead.innerText(".projTotal"), /216,000/);
     await pick(lead, "South Valley");

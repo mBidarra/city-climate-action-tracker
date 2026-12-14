@@ -1,10 +1,4 @@
-import React, {
-  useState,
-  useLayoutEffect,
-  useRef,
-  useId,
-  useMemo,
-} from "react";
+import React, { useState, useLayoutEffect, useRef, useMemo } from "react";
 import {
   ChartLine,
   ListChecks,
@@ -15,7 +9,6 @@ import {
   Info,
   Table2,
   ChevronDown,
-  LockKeyhole,
 } from "lucide-react";
 import { useApp } from "./common.jsx";
 import { projectEmissions } from "../src/projection";
@@ -63,9 +56,9 @@ export function StaffTabs({ tab, setTab }) {
     </div>
   );
 }
-function SeriesChart({ series, previous, baseline, index, choose, small }) {
+function SeriesChart({ series, baseline, index, choose }) {
   const ref = useRef(null);
-  const [width, setWidth] = useState(small ? 360 : 700);
+  const [width, setWidth] = useState(700);
   useLayoutEffect(() => {
     const node = ref.current;
     const measure = () => setWidth(Math.max(180, Math.floor(node.clientWidth)));
@@ -77,7 +70,7 @@ function SeriesChart({ series, previous, baseline, index, choose, small }) {
   const pts = series.points,
     last = pts.length - 1;
   const w = width,
-    h = small ? 163 : width < 420 ? 215 : 253;
+    h = width < 420 ? 215 : 253;
   const left = width < 340 ? 54 : 65,
     top = 16,
     bottom = h - 33,
@@ -101,21 +94,18 @@ function SeriesChart({ series, previous, baseline, index, choose, small }) {
     const fraction = (e.clientX - rect.left - left) / (right - left);
     choose(Math.min(last, Math.max(0, Math.round(fraction * last))));
   };
-  const plot = (s, before) => {
-    const color = before ? "#455f8b" : "#007359";
+  const plot = (s) => {
+    const color = "#007359";
     return (
       <g>
-        {s.hasRange && (
-          <path d={band(s.points)} fill={before ? "#819ace66" : "#51bf9080"} />
-        )}
+        {s.hasRange && <path d={band(s.points)} fill="#51bf9080" />}
         {(s.hasRange ? ["high", "low"] : ["high"]).map((key) => (
           <path
             key={key}
             d={steps(s.points, key)}
             stroke={color}
             fill="none"
-            strokeWidth={s.hasRange ? 1.35 : before ? 2 : 2.8}
-            strokeDasharray={before ? "6 5" : undefined}
+            strokeWidth={s.hasRange ? 1.35 : 2.8}
             strokeLinejoin="round"
           />
         ))}
@@ -191,8 +181,7 @@ function SeriesChart({ series, previous, baseline, index, choose, small }) {
           strokeDasharray="3 5"
           strokeLinecap="round"
         />
-        {previous && plot(previous, true)}
-        {plot(series, false)}
+        {plot(series)}
         <line
           x1={x(index)}
           y1={top}
@@ -209,23 +198,6 @@ function SeriesChart({ series, previous, baseline, index, choose, small }) {
           stroke="#ac631d"
           strokeWidth="2"
         />
-        {previous &&
-          [
-            ...new Set([
-              previous.points[index].low,
-              previous.points[index].high,
-            ]),
-          ].map((v) => (
-            <circle
-              key={v}
-              cx={x(index)}
-              cy={y(v)}
-              r="5"
-              fill="white"
-              stroke="#455f8b"
-              strokeWidth="2"
-            />
-          ))}
         {[...new Set([p.low, p.high])].map((v) => (
           <circle
             key={v}
@@ -242,7 +214,7 @@ function SeriesChart({ series, previous, baseline, index, choose, small }) {
   );
 }
 
-function YearReadout({ points, index, choose, old, compact }) {
+function YearReadout({ points, index, choose }) {
   const p = points[index],
     cap = points.length - 1;
   return (
@@ -280,19 +252,10 @@ function YearReadout({ points, index, choose, old, compact }) {
         </button>
       </div>
       <dl aria-live="polite" aria-atomic="true">
-        {old && (
-          <div>
-            <dt>
-              <i className="beforeLine" />
-              Before
-            </dt>
-            <dd className="beforeValue">{value(old[index])}</dd>
-          </div>
-        )}
         <div>
           <dt>
             <i />
-            {old ? "With draft" : "Projected emissions"}
+            Projected emissions
           </dt>
           <dd className="projectedValue">{value(p)}</dd>
         </div>
@@ -304,54 +267,41 @@ function YearReadout({ points, index, choose, old, compact }) {
           <dd className="referenceValue">{referenceLabel(p.reference)}</dd>
         </div>
       </dl>
-      {!compact && (
-        <p>
-          {p.count} {p.count === 1 ? "action" : "actions"} included in {p.year}.
-          {p.planned
-            ? " " +
-              p.planned +
-              (p.planned === 1 ? " is" : " are") +
-              " currently planned."
-            : ""}
-        </p>
-      )}
+      <p>
+        {p.count} {p.count === 1 ? "action" : "actions"} included in {p.year}.
+        {p.planned
+          ? " " +
+            p.planned +
+            (p.planned === 1 ? " is" : " are") +
+            " currently planned."
+          : ""}
+      </p>
     </div>
   );
 }
 
-function Chart({ series, city, before, initialYear }) {
-  const compact = !!before;
+function Chart({ series, city }) {
   const pts = series.points;
   const [choice, setChoice] = useState(null);
-  const index =
-    choice ??
-    Math.max(0, Math.min(pts.length - 1, (initialYear ?? city.year) - now));
+  const index = choice ?? pts.length - 1;
   return (
-    <div className={"scenarioView" + (compact ? " isDraft" : "")}>
+    <div className="scenarioView">
       <div className="projGraphic">
         <div className="projUnit">Tonnes of CO₂ per year</div>
         <SeriesChart
           series={series}
-          previous={before}
           baseline={city.baseline}
           index={index}
           choose={setChoice}
-          small={compact}
         />
-        {(series.hasRange || before?.hasRange) && (
+        {series.hasRange && (
           <p className="bandNote">
             <i />
             Shading shows the range of estimates.
           </p>
         )}
       </div>
-      <YearReadout
-        points={pts}
-        index={index}
-        choose={setChoice}
-        old={before?.points}
-        compact={compact}
-      />
+      <YearReadout points={pts} index={index} choose={setChoice} />
     </div>
   );
 }
@@ -562,74 +512,6 @@ export function ProjectionPage({ onManage }) {
           )}
         </>
       )}
-    </div>
-  );
-}
-
-export function DraftComparison({ proposed, pendingYear, year }) {
-  const { city, actions } = useApp();
-  const [open, setOpen] = useState(false);
-  const id = useId();
-  if (city.year <= now) return null;
-  const valid = !!proposed && !pendingYear;
-  const initialYear = year > city.year ? city.year : Math.max(now, year);
-  return (
-    <div className="comparison">
-      <button
-        type="button"
-        className="compareToggle"
-        aria-expanded={open}
-        aria-controls={id}
-        onClick={(e) => {
-          const trigger = e.currentTarget;
-          setOpen(!open);
-          requestAnimationFrame(() => {
-            if (window.matchMedia("(min-width: 861px)").matches)
-              trigger.closest("dialog")?.scrollTo({ top: 0 });
-            else
-              trigger.closest(".afterBox")?.scrollIntoView({ block: "start" });
-          });
-        }}
-      >
-        <ChartLine size={17} />
-        {open ? "Back to totals" : "Compare projections"}
-        <ChevronDown size={16} />
-      </button>
-      <div id={id} hidden={!open}>
-        {open && valid && (
-          <>
-            <p className="comparisonNote">
-              <LockKeyhole size={14} />
-              Both scenarios assume full reductions from each start year,
-              including planned actions.
-            </p>
-            <Chart
-              key={initialYear}
-              city={city}
-              series={scenario(city, proposed)}
-              before={scenario(city, actions)}
-              initialYear={initialYear}
-            />
-            <p className="comparisonNote">
-              Matching lines overlap. The dotted line is a reference from the{" "}
-              {now} starting point to zero in {city.year}.
-            </p>
-            {year > city.year && (
-              <p className="delayed">
-                The draft starts after {city.year}. It adds no reduction to this
-                projection.
-              </p>
-            )}
-          </>
-        )}
-        {open && !valid && (
-          <p className="comparisonNote">
-            {pendingYear
-              ? "Confirm the start year or enter a different year to compare scenarios."
-              : "Complete the action details to compare scenarios."}
-          </p>
-        )}
-      </div>
     </div>
   );
 }

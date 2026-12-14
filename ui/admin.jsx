@@ -2,7 +2,6 @@ import React, { useState, useRef } from "react";
 import {
   ArrowRight,
   ChevronDown,
-  Info,
   Sparkles,
   Plus,
   PenLine,
@@ -14,8 +13,8 @@ import {
   TriangleAlert,
   LockKeyhole,
 } from "lucide-react";
-import { useApp, Dialog, Source, Select, Effect } from "./common.jsx";
-import { DraftImpact } from "./hybrid.jsx";
+import { useApp, Dialog, Source, Select } from "./common.jsx";
+import { ActionHeading, DraftImpact, ReviewNote } from "./hybrid.jsx";
 import { TeamCatalog } from "./team-list.jsx";
 import { now, sectors, statusNames, examples } from "./model.jsx";
 
@@ -253,10 +252,10 @@ export function Review({ draft, change, close }) {
             original={original}
             error={errorCode}
             pendingYear={verify}
-            changeIcon={(key) => set("iconKey", key)}
           />
         </div>
         <div className="formFields">
+          <ActionHeading data={d} changeIcon={(key) => set("iconKey", key)} />
           {draft.notes?.length > 0 && (
             <p className="smallInfo">{draft.notes.join(" ")}</p>
           )}
@@ -446,14 +445,7 @@ export function Review({ draft, change, close }) {
               )}
             </div>
           )}
-          {!errorCode && (
-            <div className="effect">
-              <Info size={16} />
-              <div>
-                <Effect a={{ ...d, year: +d.year, status: +d.status }} />
-              </div>
-            </div>
-          )}
+          {!errorCode && <ReviewNote data={d} original={original} />}
         </div>
       </div>
       <div className="modalfoot">

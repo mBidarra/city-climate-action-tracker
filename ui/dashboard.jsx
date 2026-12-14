@@ -15,7 +15,7 @@ import { span, figure } from "./format.js";
 import { Landscape } from "./art.jsx";
 import { statusNames } from "./model.jsx";
 import { Catalog } from "./catalog.jsx";
-import { Dialog, useApp, SectorIcon } from "./common.jsx";
+import { Dialog, useApp, SectorIcon, TonnesCO2 } from "./common.jsx";
 
 function StageStrip() {
   const { actions, m, showActions } = useApp();
@@ -218,7 +218,7 @@ function Coverage() {
                     />
                   ))}
               </svg>
-              <div>
+              <div aria-hidden="true">
                 <strong>{pct(m.coverage)}</strong>
                 <span>covered</span>
               </div>
@@ -232,7 +232,7 @@ function Coverage() {
               Potential annual cut
             </dt>
             <dd>
-              {figure(m, "potential")} <small>t CO₂</small>
+              {figure(m, "potential")} <TonnesCO2 />
             </dd>
           </div>
           <div className={full ? "zero" : ""}>
@@ -241,7 +241,7 @@ function Coverage() {
               Still needed per year
             </dt>
             <dd>
-              {figure(m, "gap")} <small>t CO₂</small>
+              {figure(m, "gap")} <TonnesCO2 />
             </dd>
           </div>
         </dl>
@@ -280,7 +280,11 @@ function BySector() {
             <SectorIcon id={g.id} />
             <div>
               <div className="between">
-                <span>{g.name}</span> <b>{span(g.amount, g.max)} t</b>
+                <span>{g.name}</span>{" "}
+                <b>
+                  {span(g.amount, g.max)} <span aria-hidden="true">t</span>
+                  <span className="sr">tonnes of carbon dioxide per year</span>
+                </b>
               </div>
               <div className="track" aria-hidden="true">
                 <div

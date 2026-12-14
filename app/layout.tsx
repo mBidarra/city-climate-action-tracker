@@ -12,9 +12,9 @@ import "../ui/public.css";
 import "../ui/multi.css";
 import "../ui/projection.css";
 import "../ui/live.css";
+import "../ui/impact.css";
 import type { ReactNode } from "react";
 export const metadata = {
-  title: "Climate Tracker",
   description:
     "Explore your city's climate actions and see the potential impact of its plan.",
 };

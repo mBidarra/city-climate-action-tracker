@@ -66,39 +66,6 @@
   font-size: 12.5px;
   vertical-align: middle;
 }
-.afterBox .previewLabel {
-  font-size: 15px;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  margin-bottom: 10px;
-}
-.after {
-  margin-top: 17px;
-  font-size: 13px;
-}
-.after .between {
-  margin-top: 7px;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.after .between > span:first-child {
-  color: #526960;
-}
-.after .row {
-  gap: 6px;
-  font-variant-numeric: tabular-nums;
-}
-.after .same {
-  color: #4a655d;
-}
-.after .diff {
-  color: #086848;
-}
-.after s {
-  color: var(--muted);
-  text-decoration: none;
-}
-.after p,
 .delayed {
   font-size: 13px;
   margin-top: 7px;
