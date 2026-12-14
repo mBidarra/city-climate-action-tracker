@@ -1,0 +1,529 @@
+.resident a,
+.returnHome {
+  color: var(--brand);
+  text-decoration: none;
+}
+.resident a:focus-visible,
+.returnHome:focus-visible {
+  outline: 3px solid #008260;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.resident main:focus,
+.publicCat:focus {
+  outline: none;
+}
+.resident nav a {
+  font-weight: 620;
+  font-size: 14px;
+  color: #4d635f;
+  position: relative;
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+.resident nav a[aria-current],
+.resident nav a:hover {
+  color: var(--brand);
+}
+.resident nav a[aria-current]:after {
+  content: "";
+  height: 3px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #05735b;
+  border-radius: 5px 5px 0 0;
+}
+.resident .brand {
+  color: var(--muted);
+}
+.resident .brand span {
+  max-width: min(390px, 28vw);
+}
+.btn.adminLogin {
+  height: 40px;
+  padding: 0 15px;
+  font-size: 13.5px;
+  gap: 8px;
+  margin-left: 5px;
+}
+.resident .btn.primary {
+  color: #fff;
+}
+.resident.atHome {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+.homeMain {
+  flex: auto;
+  display: flex;
+}
+.welcomeCity {
+  flex: auto;
+  position: relative;
+  background:
+    radial-gradient(
+      ellipse at 19% 66%,
+      #f6fdf1 3%,
+      #edf9ec77 44%,
+      transparent 69%
+    ),
+    linear-gradient(115deg, #e2f4ed, #b5e4e1);
+  overflow: hidden;
+  isolation: isolate;
+}
+.homeMain .landscape {
+  position: absolute;
+  bottom: -1px;
+  right: 0;
+  max-height: none;
+  width: 100%;
+  height: auto;
+  mask-image: none;
+  z-index: -1;
+  pointer-events: none;
+}
+.introFrame {
+  padding-top: clamp(60px, 12vh, 156px);
+  padding-bottom: min(17vw, 330px);
+}
+.welcomeCopy {
+  max-width: 50%;
+  overflow-wrap: anywhere;
+}
+.welcomeCopy h1 {
+  font-size: clamp(43px, 5.35vw, 78px);
+  line-height: 1.025;
+  letter-spacing: -0.06em;
+  color: #10382f;
+  font-weight: 680;
+}
+.welcomeCopy h1 strong {
+  color: #05735c;
+  font-weight: inherit;
+}
+.welcomeCopy p {
+  font-size: clamp(18px, 1.46vw, 22px);
+  line-height: 1.6;
+  color: #274c43;
+  max-width: 510px;
+  letter-spacing: -0.012em;
+  margin: 24px 0 31px;
+  text-wrap: pretty;
+}
+.welcomeCopy p a {
+  font-weight: 640;
+  color: #075d4c;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: #308469;
+}
+.welcomeCopy p a:hover {
+  color: #03372c;
+  text-decoration-thickness: 2px;
+}
+.btn.viewReport {
+  display: inline-flex;
+  height: 52px;
+  gap: 20px;
+  padding-inline: 23px;
+  font-size: 16px;
+  box-shadow: 0 4px 10px #08483915;
+  border-radius: 12px;
+}
+.viewReport svg {
+  height: 19px;
+  width: 19px;
+}
+.publicCat {
+  scroll-margin: 60px;
+}
+.crumbs,
+.localExample,
+.lessonActions,
+.related,
+.citation {
+  display: flex;
+  align-items: center;
+}
+.lesson {
+  max-width: 990px;
+  margin: 0 auto;
+}
+.crumbs {
+  gap: 9px;
+  margin: 4px 0 22px;
+  color: #50655f;
+  font-size: 14px;
+}
+.crumbs a {
+  font-weight: 650;
+}
+.crumbs a:hover,
+.related:hover,
+.citation:hover {
+  text-decoration: underline;
+}
+.lessonHead {
+  overflow: hidden;
+  background: linear-gradient(114deg, #e3f4eb 18%, #caece6);
+  border: 1px solid #d2e8dd;
+  border-radius: 20px;
+  padding: 38px;
+  position: relative;
+  isolation: isolate;
+  min-height: 213px;
+}
+.lessonHead h1 {
+  font-size: clamp(31px, 3vw, 39px);
+  color: #0b4337;
+  letter-spacing: -0.045em;
+}
+.lessonHead p {
+  max-width: 490px;
+  color: #264c45;
+  font-size: 17px;
+  line-height: 1.55;
+  margin-top: 12px;
+}
+.lessonHead > div {
+  max-width: 59%;
+}
+.lessonHead svg {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 40%;
+  height: auto;
+  z-index: -1;
+}
+.lessonHead .landscape {
+  width: 53%;
+  mask-image: linear-gradient(90deg, transparent, #000 20%);
+}
+.reading {
+  padding: 32px 10px 0;
+}
+.examplePair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 38px;
+  margin: 22px 0 27px;
+}
+.localExample {
+  gap: 15px;
+  align-items: flex-start;
+}
+.localExample > span {
+  display: grid;
+  place-items: center;
+  flex: none;
+  height: 46px;
+  width: 46px;
+  border-radius: 14px;
+  color: #0b6e52;
+  background: #dff1e7;
+}
+.localExample:nth-child(2) > span {
+  color: #3d6488;
+  background: #e7effa;
+}
+.reading h2 {
+  font-size: 23px;
+}
+.reading p {
+  font-size: 16px;
+  color: #466057;
+  margin-top: 6px;
+  line-height: 1.56;
+}
+.takeaway {
+  padding: 24px 0;
+  border-block: 1px solid #dbe6df;
+}
+.takeaway p {
+  max-width: 810px;
+}
+.lessonActions {
+  gap: 24px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+.lessonActions .btn {
+  height: 45px;
+  font-size: 14px;
+}
+.related {
+  font-weight: 620;
+  font-size: 14px;
+  gap: 8px;
+}
+.lesson .citation {
+  gap: 7px;
+  font-size: 13px;
+  margin-top: 20px;
+  color: #49685f;
+  width: fit-content;
+}
+@media (min-width: 1750px) {
+  .introFrame {
+    padding-bottom: 20vw;
+  }
+  .welcomeCopy {
+    max-width: 48%;
+  }
+}
+@media (max-width: 1000px) {
+  .welcomeCopy {
+    max-width: 58%;
+  }
+  .welcomeCopy p {
+    max-width: 400px;
+  }
+  .introFrame {
+    padding-bottom: 23vw;
+  }
+  .homeMain .landscape {
+    width: 112%;
+  }
+  .lessonHead > div {
+    max-width: 64%;
+  }
+  .resident .headerInner {
+    gap: 20px;
+  }
+}
+@media (max-width: 800px) {
+  .welcomeCopy {
+    max-width: 76%;
+  }
+  .introFrame {
+    padding-bottom: 32vw;
+    padding-top: 70px;
+  }
+  .homeMain .landscape {
+    width: 125%;
+  }
+  .lessonHead {
+    padding: 25px;
+  }
+  .lessonHead p {
+    font-size: 16px;
+  }
+  .examplePair {
+    gap: 20px;
+  }
+}
+@media (max-width: 680px) {
+  .resident .headerInner {
+    gap: 0;
+  }
+  .resident .brand span {
+    max-width: calc(100vw - 217px);
+  }
+  .btn.adminLogin {
+    font-size: 13px;
+    height: 36px;
+    padding: 0 11px;
+    gap: 6px;
+  }
+  .resident nav {
+    justify-content: flex-start;
+  }
+  .resident nav a {
+    font-size: 14px;
+  }
+  .introFrame {
+    padding: clamp(38px, 8svh, 80px) 10px 55vw;
+  }
+  .welcomeCopy {
+    max-width: 100%;
+  }
+  .welcomeCopy h1 {
+    font-size: clamp(34px, 10.9vw, 56px);
+  }
+  .welcomeCopy p {
+    margin: 19px 0 24px;
+    font-size: 18px;
+    max-width: 460px;
+  }
+  .homeMain .landscape {
+    width: 167%;
+  }
+  .btn.viewReport {
+    height: 48px;
+    font-size: 15px;
+  }
+  .lessonHead {
+    padding: 23px 22px 145px;
+  }
+  .lessonHead > div {
+    max-width: 100%;
+  }
+  .lessonHead h1 {
+    font-size: 28px;
+  }
+  .lessonHead svg {
+    width: 275px;
+  }
+  .lessonHead .landscape {
+    width: 93%;
+    max-height: 148px;
+  }
+  .examplePair {
+    grid-template-columns: 1fr;
+  }
+  .reading {
+    padding: 24px 4px 0;
+  }
+  .reading h2 {
+    font-size: 21px;
+  }
+  .crumbs {
+    margin: 0 0 17px;
+  }
+  .lessonActions {
+    gap: 17px;
+  }
+  .welcomeCity .landscape {
+    right: -6%;
+  }
+}
+@media (max-width: 380px) {
+  .resident .brand span {
+    max-width: calc(100vw - 180px);
+  }
+  .btn.adminLogin {
+    font-size: 12px;
+    padding: 0 8px;
+  }
+  .introFrame {
+    padding-inline: 5px;
+  }
+  .welcomeCopy p {
+    font-size: 16px;
+  }
+  .lessonHead {
+    padding-inline: 16px;
+  }
+}
+.amountHeading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: #253e35;
+  margin-bottom: -9px;
+}
+.amountHeading b {
+  font-weight: 630;
+}
+.amountHeading .link {
+  font-size: 13px;
+}
+.rangeFields p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #426355;
+}
+.pointField {
+  min-width: 0;
+}
+.pointField .toggleRange {
+  margin-top: 7px;
+  font-size: 13px;
+}
+.rangeFields .unitField input[type="number"] {
+  padding-right: 56px;
+}
+.rangeFields .unitField input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.formFields .fieldpair.hasRange {
+  grid-template-columns: 1fr 1fr;
+}
+.rangedChart.planChart {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin: 21px 0;
+}
+.bounds {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+}
+.scenario .between {
+  font-size: 14px;
+  color: #38564d;
+  gap: 9px;
+}
+.scenarioBar {
+  height: 13px;
+  display: flex;
+  overflow: hidden;
+  background: var(--missing);
+  border-radius: 5px;
+  margin-top: 6px;
+}
+.scenarioBar i {
+  background: var(--cover);
+  box-shadow: 1px 0 white;
+}
+.verdict.uncertain {
+  color: #82520d;
+}
+.rangedChart .keyNumbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 10px;
+}
+.rangedChart .keyNumbers > div {
+  margin: 0;
+}
+.rangedChart .keyNumbers dd {
+  font-size: clamp(17px, 1.4vw, 21px);
+  margin-left: 0;
+}
+.rangedChart .keyNumbers dt {
+  font-size: 13px;
+}
+.after .between .row {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 560px) {
+  .rangedChart .keyNumbers {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .rangedChart .keyNumbers dd {
+    font-size: 19px;
+    margin-left: 19px;
+  }
+  .rangeFields .fieldpair {
+    gap: 10px;
+  }
+  .rangeFields .unitField input[type="number"] {
+    padding: 0 4px 0 10px;
+  }
+  .rangeFields .unitField span {
+    position: static;
+    display: block;
+    transform: none;
+    font-weight: 500;
+    font-size: 12px;
+    margin-top: 3px;
+  }
+  .pointField .toggleRange {
+    min-height: 26px;
+  }
+}

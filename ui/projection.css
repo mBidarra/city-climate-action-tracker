@@ -1,0 +1,593 @@
+.staffTabs,
+.staffTabs button,
+.scopeChoice,
+.projectionTitle,
+.yearStepper,
+.yearStepper button,
+.scenarioFooter summary,
+.scenarioDisclaimer,
+.projectionReview h2,
+.projectionReview > div,
+.compareToggle,
+.comparisonNote,
+.bandNote {
+  display: flex;
+  align-items: center;
+}
+.staffTabs {
+  gap: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+.staffTabs button {
+  color: #52665e;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 610;
+  padding: 0 0 14px;
+  position: relative;
+}
+.staffTabs [aria-pressed="true"],
+.staffTabs button:hover {
+  color: var(--brand);
+}
+.staffTabs [aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 5px 5px 0 0;
+  left: 0;
+  right: 0;
+  background: var(--brand);
+}
+.superTools + .staffTabs {
+  margin-top: -5px;
+}
+.projectionTitle {
+  gap: 18px;
+  justify-content: space-between;
+  margin-bottom: 21px;
+}
+.projectionTitle h1 {
+  font-size: 32px;
+  letter-spacing: -0.045em;
+}
+.projectionTitle p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #4a645a;
+  overflow-wrap: anywhere;
+}
+.projectionTitle p span {
+  margin: 0 4px;
+}
+.scopeChoice {
+  border: 1px solid #d6e3dd;
+  background: white;
+  padding: 4px;
+  border-radius: 12px;
+  flex: none;
+}
+.scopeChoice button {
+  font-size: 13px;
+  color: #496157;
+  padding: 9px 16px;
+  border-radius: 8px;
+  min-height: 36px;
+  font-weight: 610;
+}
+.scopeChoice button[aria-pressed="true"] {
+  background: #086650;
+  color: white;
+}
+.scopeChoice button[aria-pressed="false"]:hover {
+  background: #eff6f3;
+}
+.projectionCard,
+.noProjection {
+  border-radius: 19px;
+  border: 1px solid #d5e5dd;
+  background: white;
+  box-shadow: 0 2px 6px #15392b04;
+  overflow: hidden;
+}
+.noProjection {
+  padding: 54px 22px;
+  text-align: center;
+}
+.noProjection > svg {
+  margin: auto;
+  color: #11745c;
+}
+.noProjection h2 {
+  margin: 15px 0 7px;
+}
+.noProjection button {
+  margin: 19px auto 0;
+}
+.scenarioTitle {
+  padding: 23px 28px 0;
+  background: linear-gradient(#f1faf5, white);
+}
+.scenarioTitle h2 {
+  font-size: 15px;
+  letter-spacing: -0.016em;
+  color: #355249;
+  font-weight: 570;
+}
+.projTotal {
+  display: block;
+  font-size: 34px;
+  line-height: 1.2;
+  color: #076450;
+  letter-spacing: -0.046em;
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+.projTotal small {
+  white-space: nowrap;
+  font-size: 16px;
+  letter-spacing: -0.015em;
+  color: #48675b;
+  font-weight: 550;
+}
+.scenarioTitle p,
+.scenarioDisclaimer,
+.scopeNote {
+  color: #50655c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.scenarioView {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(235px, 24%);
+  gap: 30px;
+  padding: 17px 28px 18px;
+  align-items: stretch;
+}
+.projGraphic,
+.projPlot,
+.yearReadout,
+.together,
+.afterBox {
+  min-width: 0;
+}
+.projUnit {
+  color: #466358;
+  font-size: 12px;
+  font-weight: 560;
+}
+.projPlot {
+  width: 100%;
+  cursor: crosshair;
+  touch-action: pan-y;
+  user-select: none;
+}
+.projPlot svg {
+  width: 100%;
+  font-family: inherit;
+  max-width: 100%;
+  display: block;
+  height: auto;
+}
+.projPlot text {
+  font-size: 12px;
+  fill: #50675d;
+  font-variant-numeric: tabular-nums;
+}
+.projPlot text.chosenTick {
+  font-weight: 720;
+  fill: #08634f;
+}
+.bandNote {
+  margin: 7px 0 0;
+  gap: 7px;
+  color: #445f56;
+  font-size: 12px;
+}
+.bandNote i {
+  height: 10px;
+  width: 17px;
+  background: #b9e3ce;
+  border-block: 1px solid #087257;
+}
+.yearReadout {
+  background: #f5f9f7;
+  padding: 18px 20px;
+  border: 1px solid #e0ebe5;
+  border-radius: 15px;
+}
+.yearStepper {
+  gap: 9px;
+  justify-content: space-between;
+}
+.yearStepper > div {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.yearStepper select {
+  background: none;
+  color: #16453a;
+  padding: 0 21px 0 2px;
+  font-size: 16px;
+  font-weight: 700;
+  border: 0;
+  height: 33px;
+  appearance: none;
+  box-shadow: none;
+}
+.yearStepper > div svg {
+  position: absolute;
+  right: 0;
+  pointer-events: none;
+}
+.yearStepper button {
+  flex: none;
+  justify-content: center;
+  border: 1px solid #d6e4dd;
+  border-radius: 8px;
+  width: 34px;
+  height: 34px;
+  color: var(--brand);
+  background: white;
+}
+.yearStepper button:not(:disabled):hover {
+  border-color: #4e967e;
+}
+.yearReadout dl {
+  margin: 18px 0 12px;
+  display: grid;
+  gap: 16px;
+}
+.yearReadout dt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #435c54;
+  font-weight: 530;
+}
+.yearReadout dt i {
+  height: 0;
+  width: 23px;
+  border-top: 3px solid #007359;
+  flex: none;
+}
+.yearReadout i.pathLine {
+  border-top: 3px dotted #ab611f;
+}
+.yearReadout i.beforeLine {
+  border-top: 2px dashed #455f8b;
+}
+.yearReadout dd {
+  font-size: 21px;
+  letter-spacing: -0.037em;
+  font-weight: 690;
+  line-height: 1.2;
+  margin: 4px 0 0 31px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.yearReadout .projectedValue {
+  color: #02644d;
+}
+.yearReadout p {
+  color: #4c655b;
+  font-size: 12.5px;
+  border-top: 1px solid #dce6de;
+  padding-top: 11px;
+}
+.scenarioFooter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 20px;
+  align-items: start;
+  border-top: 1px solid var(--border);
+  padding: 0 28px;
+}
+.scenarioFooter details {
+  min-width: 0;
+}
+.scenarioFooter summary {
+  cursor: pointer;
+  gap: 8px;
+  height: 52px;
+  color: #06634e;
+  font-size: 13px;
+  font-weight: 630;
+  list-style: none;
+  max-width: 100%;
+  width: fit-content;
+}
+.scenarioFooter summary::-webkit-details-marker {
+  display: none;
+}
+.scenarioFooter details[open] summary svg:last-child,
+.compareToggle[aria-expanded="true"] svg:last-child {
+  transform: rotate(180deg);
+}
+.annualTable summary {
+  margin-left: auto;
+}
+.scenarioFooter ul {
+  margin: 0 0 23px;
+  padding-left: 18px;
+  color: #476056;
+  font-size: 14px;
+  line-height: 1.52;
+}
+.scenarioFooter li + li {
+  margin-top: 8px;
+}
+.tableScroll {
+  max-height: 320px;
+  overflow: auto;
+  margin: 0 0 18px;
+}
+.tableScroll table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.tableScroll caption {
+  text-align: left;
+  padding-bottom: 12px;
+  color: #506358;
+}
+.tableScroll th,
+.tableScroll td {
+  border-bottom: 1px solid #e5ece8;
+  padding: 7px 5px;
+  overflow-wrap: anywhere;
+}
+.tableScroll th:first-child {
+  text-align: left;
+  width: 21%;
+}
+.tableScroll thead {
+  background: #eff6f2;
+  position: sticky;
+  top: 0;
+}
+.scenarioDisclaimer {
+  gap: 8px;
+  align-items: flex-start;
+  margin: 13px 2px;
+}
+.scenarioDisclaimer svg {
+  color: var(--brand);
+  margin-top: 1px;
+}
+.scopeNote {
+  margin-top: 8px;
+}
+.projectionReview {
+  margin-top: 18px;
+  background: #fffaee;
+  border: 1px solid #eedeb9;
+  border-radius: 14px;
+  padding: 16px 22px;
+}
+.projectionReview h2 {
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: #815016;
+  gap: 8px;
+}
+.projectionReview > div {
+  justify-content: space-between;
+  gap: 6px 18px;
+  margin-top: 7px;
+  flex-wrap: wrap;
+}
+.projectionReview p {
+  color: #674c29;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.projectionReview button {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.comparison {
+  border-top: 1px solid #dce7e0;
+  margin-top: 17px;
+  padding-top: 10px;
+}
+.afterBox {
+  scroll-margin-top: 16px;
+}
+.afterBox:has(.compareToggle[aria-expanded="true"]) > :is(.previewLabel, .miniAction, .after) {
+  display: none;
+}
+.comparison:has(.compareToggle[aria-expanded="true"]) {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+}
+.compareToggle {
+  color: #075d4b;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 650;
+  min-height: 32px;
+  width: 100%;
+}
+.compareToggle svg:last-child {
+  margin-left: auto;
+}
+.comparisonNote {
+  font-size: 12px;
+  color: #4a6158;
+  line-height: 1.5;
+  gap: 7px;
+  align-items: flex-start;
+  margin-top: 7px;
+}
+.comparisonNote svg {
+  margin-top: 2px;
+}
+.scenarioView.isDraft {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 12px 13px 9px;
+  margin-top: 12px;
+}
+.isDraft .yearReadout {
+  padding: 10px 0 0;
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid var(--border);
+  background: none;
+  margin-top: 8px;
+}
+.isDraft .yearReadout dl {
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+.isDraft .yearReadout dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.isDraft .yearReadout dd {
+  font-size: 14px;
+  margin: 0;
+}
+.isDraft .yearReadout dt,
+.isDraft .projUnit {
+  font-size: 12px;
+}
+.isDraft .projPlot text {
+  font-size: 11px;
+}
+.isDraft .yearStepper button {
+  height: 29px;
+  width: 31px;
+}
+.isDraft .yearStepper select {
+  font-size: 14px;
+  height: 29px;
+}
+@media (max-width: 900px) {
+  .scenarioView {
+    gap: 16px;
+    padding: 16px 18px;
+  }
+  .scenarioTitle {
+    padding: 20px 20px 0;
+  }
+  .scenarioFooter {
+    padding: 0 20px;
+  }
+  .yearReadout {
+    padding: 16px 14px;
+  }
+}
+@media (max-width: 760px) {
+  .projectionTitle {
+    display: block;
+    margin-bottom: 17px;
+  }
+  .projectionTitle h1 {
+    font-size: 28px;
+  }
+  .scopeChoice {
+    margin-top: 15px;
+    width: fit-content;
+  }
+  .scopeChoice button {
+    padding-inline: 12px;
+  }
+  .scenarioView {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .scenarioFooter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .annualTable summary {
+    margin-left: 0;
+  }
+  .annualTable {
+    border-top: 1px solid var(--border);
+  }
+  .projTotal {
+    font-size: 27px;
+  }
+  .scenarioView:not(.isDraft) .yearReadout dl {
+    margin: 12px 0;
+    gap: 11px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .scenarioView:not(.isDraft) .yearReadout dd {
+    margin-left: 0;
+    font-size: 17px;
+  }
+  .yearReadout dt {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .yearReadout dt i {
+    width: 17px;
+  }
+  .staffTabs {
+    gap: 20px;
+    margin-bottom: 18px;
+  }
+  .staffTabs button {
+    gap: 6px;
+    font-size: 13.5px;
+    padding-bottom: 12px;
+  }
+  .projectionReview {
+    padding: 15px;
+  }
+}
+@media (max-width: 420px) {
+  .scenarioView {
+    padding: 14px;
+  }
+  .scenarioTitle {
+    padding: 18px 14px 0;
+  }
+  .projTotal small {
+    font-size: 14px;
+  }
+  .scenarioFooter {
+    padding: 0 14px;
+  }
+  .scenarioView:not(.isDraft) .yearReadout dl {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .yearReadout dl > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .yearReadout dd {
+    font-size: 16px;
+    margin: 0;
+  }
+  .isDraft .yearReadout dd {
+    font-size: 13px;
+  }
+  .staffTabs {
+    gap: 14px;
+  }
+  .staffTabs button {
+    font-size: 13px;
+  }
+}

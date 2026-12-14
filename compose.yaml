@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: oef
+      POSTGRES_USER: oef
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a local password in .env}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - oef_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U oef -d oef"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  oef_data: {}

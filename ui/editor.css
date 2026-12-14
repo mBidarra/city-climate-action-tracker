@@ -1,0 +1,341 @@
+.paste {
+  padding: 20px 23px 18px;
+  background: linear-gradient(105deg, #eff8f4, #edf6f1);
+  border-color: #d0e6d9;
+  margin: 0 0 28px;
+}
+.pasteHeading h2 {
+  font-size: 18px;
+  color: #174e40;
+}
+.wand,
+.manualChoice > span {
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  width: 33px;
+  height: 33px;
+  background: #d7efe2;
+  color: #086447;
+}
+.samples select {
+  border: none;
+  background: none;
+  color: var(--brand);
+  font-size: 13px;
+  font-weight: 650;
+  box-shadow: none;
+  height: 32px;
+  padding-left: 9px;
+  padding-right: 31px;
+}
+.samples select:hover {
+  background: #dbeee4;
+}
+.samples svg {
+  color: var(--brand);
+}
+.paste textarea {
+  height: 87px;
+  display: block;
+  margin: 14px 0 13px;
+  min-height: 70px;
+  line-height: 1.55;
+  padding: 12px 15px;
+  border-color: #cadfd4;
+  resize: vertical;
+}
+.pasteBottom {
+  gap: 14px;
+}
+.pasteBottom span {
+  font-size: 12.5px;
+  color: #4a6d5f;
+}
+.paste .btn {
+  height: 39px;
+  min-width: 150px;
+}
+.wizard {
+  max-width: 795px;
+  margin: auto;
+}
+.back {
+  margin: 5px 0 26px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.wizardLead {
+  margin: 0 0 25px;
+}
+.wizardLead h1 {
+  margin-top: 9px;
+  font-size: 36px;
+}
+dialog {
+  color: var(--ink);
+  width: min(550px, calc(100% - 40px));
+  border: none;
+  border-radius: 21px;
+  padding: 0;
+  background: white;
+  box-shadow: 0 20px 110px #102b2240;
+  max-height: calc(100dvh - 45px);
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+dialog::backdrop {
+  background: #0c241f64;
+  backdrop-filter: blur(3px);
+}
+dialog.wide {
+  width: min(946px, calc(100% - 52px));
+}
+dialog.drawer {
+  margin: 0 0 0 auto;
+  border-radius: 22px 0 0 22px;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(100%, 455px);
+}
+dialog.drawer .modalhead {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 2;
+  padding-block: 17px;
+}
+dialog.drawer .modalhead h2 {
+  font-size: 18px;
+  font-weight: 640;
+  font-family: DM, sans-serif;
+}
+.modalhead {
+  padding: 22px 25px 19px 27px;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  align-items: flex-start;
+}
+.modalhead h2 {
+  font-size: 23px;
+  margin: 2px 0 0;
+}
+.modalhead p {
+  font-size: 14px;
+  margin-top: 6px;
+}
+.pad {
+  padding: 24px 27px 30px;
+}
+.method h3 {
+  margin: 22px 0 6px;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+.method p {
+  font-size: 14px;
+  color: #4b625a;
+}
+.soft {
+  background: #edf7f1;
+  border-radius: 12px;
+  padding: 14px 17px;
+  font-size: 14px;
+}
+.soft p {
+  margin-top: 4px;
+}
+.method code {
+  display: block;
+  font-family: DM, sans-serif;
+  margin-top: 9px;
+  padding: 10px 13px;
+  font-weight: 620;
+  font-size: 14px;
+  background: #f3f6f4;
+  border-radius: 8px;
+}
+.formFields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 25px 27px;
+  min-width: 0;
+  align-self: start;
+}
+.formFields label {
+  font-size: 13.5px;
+  letter-spacing: -0.01em;
+  font-weight: 630;
+  color: #253e35;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.formFields label small {
+  color: var(--muted);
+  font-weight: 450;
+  font-size: 12.5px;
+}
+.fieldpair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.fieldpair.amounts {
+  grid-template-columns: 1.4fr 1fr;
+}
+.unitField {
+  position: relative;
+}
+.unitField input:not([type="checkbox"]) {
+  padding-right: 72px;
+}
+.unitField span {
+  font-size: 13px;
+  font-weight: 520;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--muted);
+}
+.modalfoot {
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 17px 26px;
+  border-top: 1px solid var(--border);
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  z-index: 3;
+}
+.dangerLink {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  color: #b13529;
+}
+.dangerLink:hover {
+  text-decoration: underline;
+}
+.reviewBody.split,
+.fullReview {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+}
+.reviewBody.split .sourceSection {
+  background: #f7f9f8;
+  border-right: 1px solid var(--border);
+  padding: 27px;
+}
+.sourceSection h3,
+.sourceSection h2,
+.previewLabel {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+}
+.srcQuote {
+  font-size: 15px;
+  color: #3b5049;
+  line-height: 1.75;
+  margin: 18px 0 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 330px;
+  overflow: auto;
+}
+mark {
+  background: #ffedb5;
+  color: #603e0d;
+  font-weight: 600;
+  border-radius: 3px;
+}
+.private {
+  font-size: 12.5px;
+  margin: 4px 0 20px;
+  color: #597167;
+}
+.sourceSection .link {
+  font-size: 13px;
+}
+.draftlabel {
+  gap: 8px;
+  font-size: 13px;
+  color: var(--brand);
+  font-weight: 650;
+  margin-bottom: -2px;
+}
+.warning,
+.warnBox {
+  background: #fff7e5;
+  color: #764813;
+  border: 1px solid #f2dbac;
+  padding: 13px 15px;
+  border-radius: 11px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.warnBox > .row {
+  font-weight: 680;
+  font-size: 13.5px;
+}
+.warnBox p {
+  font-size: 13px;
+  line-height: 1.45;
+  color: inherit;
+  margin: 6px 0 11px;
+}
+.warnBox label {
+  flex-direction: row;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 590;
+  font-size: 13px;
+  color: inherit;
+}
+.warnBox input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--brand);
+  margin: 0 1px 0 0;
+  cursor: pointer;
+}
+.warnBox.accepted {
+  color: var(--dark);
+  background: var(--soft);
+  border-color: #c6eada;
+}
+.warning,
+.effect {
+  display: flex;
+  gap: 8px;
+}
+.effect {
+  align-items: flex-start;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.warning svg,
+.effect svg {
+  margin-top: 1px;
+}
+.error {
+  font-size: 12.5px;
+  color: #a6251b;
+  font-weight: 520;
+}
+.warnBox .error {
+  display: block;
+  margin-top: 8px;
+}
+.formFields [aria-invalid="true"] {
+  border-color: #d47f6b;
+}

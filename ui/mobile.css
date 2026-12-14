@@ -1,0 +1,1069 @@
+@media (min-width: 1051px) {
+  .lab {
+    right: 7px;
+    bottom: 19px;
+    flex-direction: column;
+    padding: 5px 4px;
+  }
+  .lab span {
+    display: none;
+  }
+  .lab i {
+    width: 17px;
+    height: 1px;
+    margin: 4px 0;
+  }
+}
+@media (min-width: 1360px) {
+  .lab {
+    right: 19px;
+  }
+}
+@media (min-width: 1600px) {
+  .lab {
+    flex-direction: row;
+  }
+  .lab span {
+    display: block;
+  }
+  .lab i {
+    width: 1px;
+    height: 17px;
+    margin: 0 4px;
+  }
+}
+@media (max-height: 800px) and (min-width: 861px) {
+  .headerInner {
+    height: 63px;
+  }
+  main.container {
+    padding-top: 19px;
+  }
+  .hero {
+    min-height: 206px;
+  }
+  .heroContent {
+    padding-block: 21px;
+  }
+  .heroContent h1 {
+    font-size: 35px;
+    margin-block: 10px 8px;
+  }
+  .heroContent .link {
+    margin-top: 14px;
+  }
+  .stats {
+    margin-top: 17px;
+    gap: 17px;
+  }
+  .panel {
+    padding: 20px 22px;
+  }
+  .sectorList {
+    margin-top: 11px;
+  }
+  .sectorline {
+    padding-block: 4px;
+  }
+  .statrow {
+    margin-top: 10px;
+  }
+  .graphbox {
+    margin-top: 15px;
+  }
+  .pageHeading {
+    margin: 7px 0 19px;
+  }
+  .pageHeading h1 {
+    font-size: 31px;
+  }
+  .paste {
+    padding-block: 15px;
+    margin-bottom: 20px;
+  }
+  .trow {
+    min-height: 59px;
+    padding-block: 9px;
+  }
+  .b-intro {
+    margin: 10px 0 22px;
+  }
+  .b-intro h1 {
+    font-size: 48px;
+  }
+  .b-intro p {
+    font-size: 15px;
+  }
+  .cardCat {
+    padding-top: 18px;
+  }
+  .cardCat .filters {
+    margin-bottom: 17px;
+  }
+  .back {
+    margin: 0 0 14px;
+  }
+  .wizardLead {
+    margin-bottom: 18px;
+  }
+  .wizardLead h1 {
+    font-size: 31px;
+  }
+  .wizardLead p {
+    margin-top: 4px;
+    font-size: 14px;
+  }
+  .reviewPage .modalfoot {
+    padding-block: 12px;
+  }
+  .formFields {
+    padding-block: 19px;
+    gap: 14px;
+  }
+  .modalhead {
+    padding-block: 15px;
+  }
+  .modalfoot {
+    padding-block: 13px;
+  }
+  .asidePreview {
+    padding-block: 18px;
+  }
+  .asidePreview .sourceSection {
+    margin-bottom: 14px;
+    padding-bottom: 13px;
+  }
+  .preview .scene {
+    height: 75px;
+  }
+}
+@media (max-width: 1150px) {
+  .heroContent {
+    padding-left: 26px;
+  }
+  .heroContent h1 {
+    font-size: 32px;
+  }
+  .heroContent p {
+    max-width: 445px;
+  }
+  .stats {
+    grid-template-columns: 1.33fr 1fr;
+    gap: 16px;
+  }
+  .panel {
+    padding-inline: 20px;
+  }
+  .sectorline {
+    gap: 9px;
+  }
+  .b-intro {
+    gap: 4%;
+    grid-template-columns: 1.03fr 1fr;
+  }
+  .planBox {
+    padding: 21px 19px 17px;
+  }
+  .planBox h2 {
+    font-size: 18px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .brand span {
+    font-size: 20px;
+  }
+  .adminStats > div,
+  .adminStats button {
+    padding-inline: 16px;
+  }
+  .cards {
+    gap: 16px;
+  }
+  .storyBody {
+    padding: 16px;
+  }
+  .story h3 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 1050px) {
+  .container {
+    width: calc(100% - 54px);
+  }
+  .headerInner {
+    gap: 10px;
+  }
+  nav {
+    gap: 21px;
+  }
+  nav button {
+    font-size: 13.5px;
+  }
+  .navRight {
+    gap: 8px;
+  }
+  .brand {
+    font-size: 15px;
+  }
+  .brand span,
+  .variantB .brand span {
+    font-size: 20px;
+  }
+  .heroContent h1 {
+    font-size: 30px;
+  }
+  .heroContent p {
+    max-width: 420px;
+    font-size: 15px;
+  }
+  .hero {
+    min-height: 213px;
+  }
+  .landscape {
+    width: 54%;
+  }
+  .lab {
+    position: static;
+    margin: auto;
+    width: fit-content;
+    box-shadow: none;
+  }
+  footer.container {
+    padding-bottom: 20px;
+  }
+  .adminStats {
+    grid-template-columns: repeat(4, 1fr) 1.4fr;
+  }
+  .adminStats button {
+    font-size: 13px;
+  }
+  .adminStats > div,
+  .adminStats button {
+    padding-inline: 13px;
+  }
+  .wizard {
+    padding-inline: 4px;
+  }
+  .heroContent {
+    width: 62%;
+  }
+  .planBox h2 {
+    font-size: 17px;
+  }
+  .planBox .flag {
+    font-size: 11.5px;
+  }
+  .b-intro {
+    margin-top: 8px;
+  }
+  .tabgrid {
+    padding-inline: 17px;
+    gap: 11px;
+  }
+  .rightFilters {
+    gap: 6px;
+  }
+  .search {
+    max-width: 310px;
+  }
+}
+@media (max-width: 910px) {
+  .stats {
+    grid-template-columns: 1.23fr 1fr;
+  }
+  .panel {
+    padding: 20px 17px;
+  }
+  .heroContent h1 {
+    font-size: 29px;
+  }
+  .heroContent p {
+    max-width: 375px;
+  }
+  .landscape {
+    width: 53%;
+  }
+  .caption {
+    font-size: 12px;
+    min-height: 31px;
+  }
+  .status {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  .planBox .between:first-child {
+    gap: 7px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .planBox h2 {
+    font-size: 18px;
+  }
+  .filterchips {
+    gap: 6px;
+  }
+  .chip {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .b-intro h1 {
+    font-size: 40px;
+  }
+  .secicon {
+    width: 34px;
+    height: 34px;
+  }
+  .b-intro p {
+    font-size: 15px;
+  }
+  .sectorline {
+    gap: 8px;
+    padding-inline: 5px;
+    font-size: 13px;
+  }
+  .adminStats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .adminStats > div:nth-child(4) {
+    border: 0;
+  }
+  .adminStats button {
+    display: none;
+  }
+  .reviewBody.split {
+    grid-template-columns: 0.78fr 1.22fr;
+  }
+  .reviewBody.split .sourceSection,
+  .formFields,
+  .asidePreview {
+    padding: 19px;
+  }
+  .fullReview {
+    grid-template-columns: 1.18fr 0.82fr;
+  }
+  .asidePreview .story h3 {
+    font-size: 18px;
+  }
+  .navRight {
+    gap: 4px;
+  }
+  .team .navConfig {
+    font-size: 13px;
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 800px) {
+  .container {
+    width: calc(100% - 40px);
+  }
+  .headerInner {
+    gap: 8px;
+    height: 65px;
+  }
+  .brand i {
+    display: none;
+  }
+  .brand {
+    font-size: 0;
+    gap: 7px;
+  }
+  .brand span,
+  .variantB .brand span {
+    font-size: 19px;
+  }
+  .mark {
+    width: 33px;
+    height: 33px;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .panel {
+    padding: 22px;
+  }
+  .caption {
+    font-size: 13px;
+    min-height: unset;
+  }
+  .heroContent {
+    padding: 23px;
+    max-width: 68%;
+    width: auto;
+  }
+  .heroContent h1 {
+    font-size: 29px;
+  }
+  .hero {
+    min-height: 210px;
+  }
+  .landscape {
+    width: 54%;
+  }
+  .heroContent p {
+    max-width: 360px;
+  }
+  .b-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 26px;
+  }
+  .b-intro h1 {
+    max-width: none;
+    text-wrap: wrap;
+    font-size: 37px;
+    margin: 9px 0;
+  }
+  .b-intro p {
+    max-width: none;
+  }
+  .planBox {
+    padding: 16px 20px;
+  }
+  .coverage {
+    margin: 14px 0 10px;
+  }
+  .cutoff {
+    padding-top: 11px;
+    margin-top: 13px;
+  }
+  .sectorline {
+    gap: 12px;
+    font-size: 14px;
+  }
+  .filterchips {
+    gap: 5px;
+  }
+  .chip {
+    padding-inline: 11px;
+  }
+  .count {
+    display: none;
+  }
+  .fieldpair {
+    gap: 12px;
+  }
+  .formFields label {
+    font-size: 13px;
+  }
+  .reviewBody.split {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+  .srcQuote {
+    font-size: 14px;
+  }
+  .btn {
+    font-size: 13px;
+    padding: 0 12px;
+  }
+  .btn.staff,
+  .btn.publicNav {
+    padding: 0 10px;
+  }
+  .language {
+    font-size: 12px;
+  }
+  .tabgrid {
+    padding-inline: 13px;
+  }
+  .pageHeading h1 {
+    font-size: 29px;
+  }
+  .guided .pasteBottom span {
+    max-width: 310px;
+  }
+  .reviewBody.split,
+  .fullReview {
+    display: flex;
+    flex-direction: column;
+  }
+  .fullReview .asidePreview {
+    order: -1;
+  }
+  .fullReview .previewLabel,
+  .fullReview .story.preview {
+    display: none;
+  }
+  .reviewBody .formFields {
+    width: 100%;
+  }
+  .asidePreview .sourceSection {
+    border: 0;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+  .asidePreview:not(:has(.sourceSection)) {
+    display: none;
+  }
+  .reviewBody.split .sourceSection,
+  .asidePreview {
+    border: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .sourceSection .srcQuote {
+    max-height: 129px;
+    margin-block: 10px;
+  }
+  .reviewBody .private {
+    margin-bottom: 9px;
+  }
+}
+@container (max-width:885px) {
+  .tabgrid {
+    grid-template-columns: minmax(0, 2fr) 0.9fr 1fr 0.4fr 1.1fr 16px;
+    font-size: 13px;
+    gap: 10px;
+  }
+  .thead {
+    font-size: 11px;
+  }
+  .trow b {
+    font-size: 13px;
+  }
+  .status {
+    font-size: 11px;
+    gap: 4px;
+    padding-inline: 6px;
+  }
+  .trow .row {
+    gap: 7px;
+  }
+  .trow .secicon {
+    height: 30px;
+    width: 30px;
+    border-radius: 8px;
+  }
+  .trow .secicon svg {
+    width: 17px;
+  }
+  .numericCol small {
+    font-size: 11px;
+  }
+}
+@container (max-width:760px) {
+  .thead {
+    display: none;
+  }
+  .tablePanel {
+    background: none;
+    border: 0;
+    box-shadow: none;
+    display: grid;
+    gap: 10px;
+  }
+  .trow {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    grid-template-areas: "title title title go" "sector year status amount";
+    align-items: center;
+    gap: 10px 12px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 12px;
+    padding: 13px 16px;
+  }
+  .trow .row {
+    grid-area: title;
+    gap: 8px;
+  }
+  .trow .row b {
+    font-size: 15px;
+  }
+  .trow .sec {
+    grid-area: sector;
+  }
+  .trow > span:nth-child(4) {
+    grid-area: year;
+  }
+  .trow > div:nth-child(3) {
+    grid-area: status;
+  }
+  .numericCol {
+    grid-area: amount;
+  }
+  .go {
+    grid-area: go;
+  }
+}
+@media (max-width: 680px) {
+  .headerInner {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .brand,
+  .navRight {
+    height: 60px;
+  }
+  .headerInner nav {
+    width: 100%;
+    order: 3;
+    justify-content: flex-start;
+    gap: 26px;
+    height: 39px;
+  }
+  nav button {
+    font-size: 14px;
+  }
+  .team .navRight {
+    gap: 4px;
+  }
+  .team .navConfig {
+    font-size: 0;
+    gap: 0;
+  }
+  .team .publicNav {
+    font-size: 12px;
+  }
+  main.container {
+    padding-top: 20px;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .hero {
+    align-items: flex-start;
+    min-height: 0;
+  }
+  .heroContent {
+    max-width: 100%;
+    padding-bottom: 105px;
+  }
+  .heroContent h1 {
+    font-size: 29px;
+  }
+  .heroContent p {
+    max-width: 98%;
+  }
+  .heroContent .link {
+    margin-top: 14px;
+  }
+  .landscape {
+    width: 70%;
+    height: auto;
+    max-height: 133px;
+  }
+  .filters {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cardCat .filters {
+    align-items: flex-start;
+  }
+  .search {
+    max-width: 100%;
+    width: 100%;
+  }
+  .rightFilters {
+    gap: 8px;
+  }
+  .rightFilters .select {
+    flex: 1;
+  }
+  .cardCat .filters .select select {
+    height: 36px;
+    font-size: 13px;
+  }
+  .filterchips {
+    gap: 6px 8px;
+  }
+  .chip {
+    font-size: 13px;
+  }
+  .pageHeading {
+    display: block;
+    margin: 8px 0 21px;
+  }
+  .pageHeading .btn {
+    margin-top: 15px;
+  }
+  .pageHeading p {
+    font-size: 14px;
+    max-width: 430px;
+  }
+  .paste {
+    padding: 16px;
+  }
+  .pasteHeading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .pasteHeading h2 {
+    font-size: 16px;
+  }
+  .pasteBottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .pasteBottom .btn {
+    width: 100%;
+  }
+  .paste textarea {
+    height: 125px;
+  }
+  .adminStats {
+    padding-inline: 4px;
+  }
+  .adminStats > div {
+    padding-inline: 8px;
+  }
+  .adminStats b {
+    font-size: 23px;
+  }
+  .adminStats > div span {
+    font-size: 11px;
+  }
+  .wizard .guided {
+    padding: 17px;
+  }
+  .wizard .guided textarea {
+    height: 185px;
+  }
+  .wizardLead h1 {
+    font-size: 30px;
+  }
+  .back {
+    margin-bottom: 20px;
+  }
+  dialog,
+  dialog.wide {
+    width: calc(100% - 20px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 15px;
+  }
+  .modalhead {
+    padding: 15px 18px;
+    gap: 12px;
+  }
+  .modalhead h2 {
+    font-size: 20px;
+  }
+  .modalhead p {
+    font-size: 13px;
+  }
+  .modalfoot {
+    gap: 5px;
+    padding: 13px 14px;
+  }
+  .formFields,
+  .reviewBody.split .sourceSection {
+    padding: 17px;
+  }
+  .pad {
+    padding: 18px;
+  }
+  .story .sec {
+    font-size: 11px;
+  }
+  .story .status {
+    font-size: 11px;
+  }
+  .storyBody {
+    padding: 13px;
+  }
+  .story h3 {
+    font-size: 20px;
+  }
+  .toast {
+    font-size: 13px;
+    gap: 8px;
+    padding: 14px 12px;
+    white-space: normal;
+    max-width: calc(100% - 20px);
+    width: max-content;
+  }
+  .toast button {
+    margin-left: 3px;
+    white-space: nowrap;
+  }
+  .toast button.toClose {
+    margin-left: 0;
+  }
+  .storyDetail .pad {
+    padding: 23px;
+  }
+  .storyDetail h1 {
+    font-size: 29px;
+  }
+}
+@media (max-width: 545px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+  .navRight {
+    gap: 3px;
+  }
+  .language {
+    padding: 7px 4px;
+  }
+  .language svg {
+    display: none;
+  }
+  .mark {
+    width: 30px;
+    height: 30px;
+  }
+  .brand {
+    gap: 6px;
+  }
+  .brand span,
+  .variantB .brand span {
+    font-size: 17px;
+  }
+  .btn.staff,
+  .btn.publicNav {
+    gap: 6px;
+    height: 34px;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .btn.staff svg,
+  .btn.publicNav svg {
+    width: 14px;
+  }
+  .team .publicNav svg {
+    display: none;
+  }
+  .team .navRight {
+    gap: 2px;
+  }
+  .team .navConfig {
+    padding-inline: 6px;
+  }
+  .stats {
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .heroContent {
+    padding: 22px 19px 103px;
+  }
+  .heroContent h1 {
+    font-size: 29px;
+    line-height: 1.05;
+    max-width: 340px;
+  }
+  .heroContent p {
+    font-size: 14px;
+  }
+  .landscape {
+    width: 92%;
+    max-height: 119px;
+  }
+  .panel {
+    padding: 19px 16px;
+  }
+  .panel h2 {
+    font-size: 18px;
+  }
+  .statrow strong {
+    font-size: 30px;
+  }
+  .statrow {
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 14px;
+  }
+  .caption {
+    font-size: 12px;
+  }
+  .legend {
+    gap: 10px 16px;
+  }
+  .legend span {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .numeric {
+    height: 220px;
+  }
+  .graph text {
+    font-size: 10.5px;
+  }
+  .sectiontitle {
+    margin: 26px 0 14px;
+  }
+  .sectiontitle h2 {
+    font-size: 18px;
+  }
+  .link {
+    font-size: 13px;
+  }
+  .chip {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .filterchips {
+    gap: 6px;
+  }
+  .b-intro h1 {
+    font-size: 39px;
+    max-width: 380px;
+    text-wrap: balance;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .storyBody {
+    padding: 17px 19px;
+  }
+  .story h3 {
+    font-size: 22px;
+  }
+  .story .status {
+    font-size: 12px;
+  }
+  .story .sec {
+    font-size: 13px;
+  }
+  .b-intro {
+    margin-bottom: 18px;
+  }
+  .planBox {
+    padding: 16px 15px;
+  }
+  .cardCat {
+    padding-top: 16px;
+  }
+  .pasteHeading h2 {
+    font-size: 15px;
+  }
+  .pasteHeading .gap10 {
+    gap: 7px;
+  }
+  .wand {
+    width: 27px;
+    height: 27px;
+  }
+  .samples select {
+    font-size: 12px;
+    width: 123px;
+    padding: 0 18px 0 3px;
+    height: 28px;
+  }
+  .samples svg {
+    right: 3px;
+  }
+  .filters select {
+    font-size: 13px;
+    padding-left: 10px;
+  }
+  .rightFilters {
+    width: 100%;
+  }
+  .cardCat .select {
+    max-width: 168px;
+  }
+  .reviewBody .formFields {
+    gap: 14px;
+  }
+  .trow {
+    grid-template-columns: 1fr 1fr auto;
+    grid-template-areas: "title title go" "sector year year" "status amount amount";
+    font-size: 12px;
+    gap: 9px 8px;
+    padding-inline: 13px;
+  }
+  .trow .row b {
+    font-size: 14px;
+  }
+  .trow > span:nth-child(4) {
+    text-align: right;
+  }
+  .trow .numericCol {
+    font-size: 13px;
+  }
+  .fieldpair,
+  .fieldpair.amounts {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .fieldpair input,
+  .fieldpair select,
+  .formFields input:not([type="checkbox"]),
+  textarea {
+    font-size: 16px;
+  }
+  .dangerLink {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .modalfoot .btn {
+    padding: 0 9px;
+    gap: 5px;
+  }
+  .modalfoot .btn svg {
+    width: 15px;
+  }
+  .adminStats > div {
+    padding-inline: 6px;
+  }
+  .wizard {
+    padding: 0;
+  }
+  .adminStats > div span {
+    font-size: 10.5px;
+  }
+  .manualChoice {
+    padding: 16px;
+    gap: 11px;
+  }
+  .storyDetail .pad {
+    padding: 18px;
+  }
+}
+@media (max-width: 365px) {
+  .brand span,
+  .variantB .brand span {
+    font-size: 15px;
+  }
+  .brand .mark {
+    width: 25px;
+    height: 25px;
+  }
+  .btn.staff,
+  .btn.publicNav,
+  .team .btn.publicNav {
+    padding-inline: 6px;
+    font-size: 11px;
+  }
+  .team .navConfig {
+    padding-inline: 3px;
+  }
+  .team .brand {
+    gap: 4px;
+  }
+  .container {
+    width: calc(100% - 24px);
+  }
+  .b-intro h1 {
+    font-size: 34px;
+  }
+  .heroContent h1 {
+    font-size: 27px;
+  }
+  .modalfoot .btn svg,
+  .dangerLink svg {
+    display: none;
+  }
+  .statrow strong {
+    font-size: 27px;
+  }
+  .pasteHeading {
+    gap: 6px;
+  }
+  .adminStats > div {
+    padding-inline: 5px;
+  }
+  .panel {
+    padding-inline: 13px;
+  }
+  .panel h2 {
+    font-size: 16px;
+  }
+}

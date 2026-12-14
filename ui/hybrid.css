@@ -1,0 +1,114 @@
+.variantC {
+  --bg: #f7f9f7;
+  --r: 16px;
+}
+.hybridCard {
+  border-radius: 21px;
+  background: white;
+  box-shadow: 0 2px 5px #08322406;
+  overflow: hidden;
+  border: 1px solid #dce9df;
+}
+.hybridCard .hero {
+  min-height: 210px;
+  border-radius: 0;
+  align-items: center;
+}
+.hybridCard .heroContent {
+  padding-block: 24px;
+}
+.hybridCard h1 strong {
+  color: #08725b;
+  font-weight: inherit;
+}
+.hybridCard p b {
+  color: #1d4a3d;
+  font-weight: 670;
+}
+.hybridCard .heroContent p {
+  max-width: 475px;
+  text-wrap: pretty;
+}
+.variantC .reviewDialog {
+  width: min(1000px, calc(100% - 45px));
+}
+.variantC .reviewBody.split {
+  grid-template-columns: 0.92fr 1.08fr;
+}
+.together {
+  background: #f6f9f7;
+  border-right: 1px solid var(--border);
+  padding: 23px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 21px;
+}
+.variantC .together .sourceSection {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.together .srcQuote {
+  font-size: 14px;
+  margin: 10px 0 9px;
+  line-height: 1.6;
+  max-height: 157px;
+}
+.together .private {
+  display: inline-flex;
+  margin: 0 14px 0 0;
+  font-size: 12px;
+  vertical-align: middle;
+}
+.together .link {
+  display: inline-flex;
+  font-size: 12.5px;
+  vertical-align: middle;
+}
+.afterBox .previewLabel {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+.after {
+  margin-top: 17px;
+  font-size: 13px;
+}
+.after .between {
+  margin-top: 7px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.after .between > span:first-child {
+  color: #526960;
+}
+.after .row {
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.after .same {
+  color: #4a655d;
+}
+.after .diff {
+  color: #086848;
+}
+.after s {
+  color: var(--muted);
+  text-decoration: none;
+}
+.after p,
+.delayed {
+  font-size: 13px;
+  margin-top: 7px;
+}
+.delayed {
+  display: flex;
+  gap: 7px;
+  align-items: flex-start;
+  color: #925708;
+}
+.delayed svg {
+  margin-top: 2px;
+}

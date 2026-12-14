@@ -1,0 +1,319 @@
+.finder {
+  min-width: 0;
+  width: 100%;
+  max-width: 370px;
+  text-align: left;
+}
+.finderLabel {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #24473b;
+}
+.pickerBox {
+  position: relative;
+}
+.pickerBox > svg {
+  position: absolute;
+  z-index: 1;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--brand);
+}
+.pickerBox .select2-container--default .select2-selection--single {
+  height: 46px;
+  background: #fff;
+  border: 1px solid #bbcfc7;
+  border-radius: 10px;
+  box-shadow: var(--shade);
+  display: flex;
+  align-items: center;
+}
+.pickerBox .select2-selection--single .select2-selection__rendered {
+  padding-left: 41px;
+  color: #1c4038;
+  padding-right: 35px;
+  font-family: inherit;
+  font-weight: 550;
+  font-size: 15px;
+}
+.pickerBox .select2-selection--single .select2-selection__arrow {
+  width: 32px;
+  height: 100%;
+  right: 5px;
+}
+.pickerBox .select2-selection--single .select2-selection__placeholder {
+  color: #516960;
+  font-weight: 450;
+}
+.pickerBox .select2-selection:focus-visible {
+  outline: 2px solid #138172;
+  outline-offset: 2px;
+}
+.select2-container .select2-dropdown {
+  border: 1px solid #bfd5ca;
+  box-shadow: 0 6px 20px #122b271c;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.select2-container--default .select2-search--dropdown {
+  padding: 8px;
+}
+.select2-container--default .select2-search--dropdown .select2-search__field {
+  padding: 8px 12px;
+  height: 39px;
+  border: 1px solid #bfd3cb;
+  border-radius: 7px;
+  font-size: 15px;
+}
+.select2-container--default
+  .select2-search--dropdown
+  .select2-search__field:focus {
+  outline: 2px solid #08725b;
+}
+.select2-container--default .select2-results__option {
+  padding: 10px 14px;
+  overflow-wrap: anywhere;
+}
+.select2-container--default .select2-results__option[aria-selected="true"] {
+  background: #eff9f3;
+}
+.select2-container--default
+  .select2-results__option--highlighted[aria-selected] {
+  background: #086552;
+  color: white;
+}
+.welcomeCity .finder {
+  margin: 19px 0 18px;
+}
+.introFrame {
+  padding-top: clamp(38px, 7vh, 88px);
+  padding-bottom: 15vw;
+}
+.welcomeCopy p {
+  margin: 19px 0;
+}
+.reportPicker {
+  margin-bottom: 20px;
+}
+.reportPicker .finder {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 480px;
+}
+.reportPicker .finderLabel {
+  margin: 0;
+  flex: none;
+}
+.reportPicker .pickerBox {
+  flex: auto;
+  min-width: 0;
+}
+.awaitCity {
+  margin: 44px 0;
+}
+.awaitCity p {
+  margin: 10px 0;
+}
+.superTools {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  padding-bottom: 22px;
+  margin: 2px 0 26px;
+  border-bottom: 1px solid var(--border);
+}
+.superTools .btn {
+  height: 46px;
+  color: var(--brand);
+}
+.accountsLink {
+  margin-left: auto;
+  text-decoration: none;
+}
+.accounts a,
+.backTeam {
+  text-decoration: none;
+}
+.exitAccount {
+  display: flex;
+  font-size: 14px;
+  align-items: center;
+  gap: 7px;
+}
+.directory .pageHeading {
+  margin: 24px 0;
+}
+.directory p {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #4f685f;
+}
+.accountPanel {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: white;
+  overflow: hidden;
+}
+.accountLine {
+  display: grid;
+  grid-template-columns: minmax(190px, 1.6fr) minmax(170px, 1fr) 105px 72px;
+  gap: 18px;
+  padding: 19px 24px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.accountLine + .accountLine {
+  border-top: 1px solid #e0e8e3;
+}
+.accountLine.head {
+  font-size: 13px;
+  font-weight: 620;
+  color: #486055;
+  background: #eef4f1;
+  padding-block: 15px;
+}
+.accountLine b,
+.accountLine small {
+  display: block;
+}
+.accountLine small {
+  color: #4e675c;
+  margin-top: 4px;
+}
+.live {
+  justify-self: start;
+  font-weight: 620;
+  color: #116649;
+  border-radius: 20px;
+  padding: 5px 12px;
+  background: #e1f6eb;
+  font-size: 13px;
+}
+.live.off {
+  background: #fce9e5;
+  color: #993628;
+}
+.activation {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 9px;
+}
+.activation input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+}
+.smallInfo {
+  font-size: 13px;
+}
+.cityForm input[readonly] {
+  background: #f4f7f5;
+  color: #435a52;
+}
+.demoSelect select {
+  padding: 0 12px;
+  border-radius: 10px;
+  color: #1e4c40;
+  background: #eef7f2;
+  border: 1px solid #b5cec0;
+  height: 44px;
+  max-width: 100%;
+  min-width: 0;
+  font-weight: 550;
+}
+.accessPanel {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+.accessMain.container {
+  padding-top: clamp(18px, 4vh, 40px);
+}
+.signinPanel {
+  padding-block: 26px;
+}
+.loginForm.formFields {
+  gap: 14px;
+  padding-top: 16px;
+}
+@media (max-width: 810px) {
+  .superTools {
+    flex-wrap: wrap;
+  }
+  .superTools .finder {
+    max-width: none;
+    width: 100%;
+  }
+  .accountLine {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 16px;
+  }
+  .accountLine.head {
+    display: none;
+  }
+  .accountLine > span:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .accountLine > .live {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .directory .pageHeading {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .accessPanel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .introFrame {
+    padding-bottom: 32vw;
+  }
+}
+@media (max-width: 680px) {
+  .introFrame {
+    padding: 36px 7px 54vw;
+  }
+  .welcomeCopy .finder {
+    max-width: none;
+  }
+  .superTools {
+    gap: 9px;
+  }
+  .superTools .btn {
+    padding: 0 10px;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .reportPicker .finder {
+    display: block;
+    max-width: none;
+  }
+  .reportPicker .finderLabel {
+    margin-bottom: 7px;
+  }
+  .accountLine {
+    font-size: 14px;
+  }
+  .access .brand span {
+    max-width: 52vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .directory h1 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 355px) {
+  .superTools .btn {
+    padding: 0 7px;
+  }
+  .superTools .btn svg {
+    display: none;
+  }
+}

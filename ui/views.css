@@ -1,0 +1,618 @@
+/* Resident view */
+.resident .headerInner {
+  gap: 25px;
+}
+.resident nav {
+  margin-left: auto;
+}
+.resident .brand span {
+  max-width: min(560px, 55vw);
+}
+.publicLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 600;
+}
+.resident .residentFoot {
+  align-items: center;
+  justify-content: space-between;
+}
+.residentFoot .link {
+  font-size: 13px;
+}
+.emptyPublic .hero {
+  min-height: 240px;
+}
+.emptyPublic .heroContent p {
+  max-width: 440px;
+}
+.waiting {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 28px 34px;
+}
+.waitingIcon,
+.signinMark {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  background: #eaf5ef;
+  color: var(--brand);
+  border-radius: 15px;
+  flex: none;
+}
+.waiting h2 {
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+.waiting p {
+  font-size: 14px;
+  color: #4b6058;
+}
+.residentGuide {
+  margin-top: 35px;
+}
+.residentGuide h2 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 21px;
+}
+.residentGuide h2 svg {
+  color: var(--brand);
+}
+.faq {
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: white;
+  box-shadow: var(--shade);
+  overflow: hidden;
+}
+.faq details + details {
+  border-top: 1px solid #e2eae6;
+}
+.faq summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  padding: 20px 24px;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary svg {
+  color: var(--brand);
+}
+.faq summary:hover {
+  background: #f7fbf8;
+}
+.faq summary:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -4px;
+}
+.faq details[open] summary {
+  color: var(--brand);
+  background: none;
+}
+.faq details[open] svg {
+  transform: rotate(180deg);
+}
+.faq p {
+  max-width: 850px;
+  margin: -4px 0 20px;
+  padding: 0 24px;
+  color: #435f51;
+  line-height: 1.6;
+}
+/* Team access */
+.access {
+  background: linear-gradient(#eff7f2, #f7f9f7 75%);
+}
+.accessMain.container,
+.configurePage.container {
+  width: min(985px, calc(100% - 64px));
+  min-height: 0;
+  padding: clamp(37px, 8vh, 100px) 0 14px;
+}
+.accessPanel {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  border-radius: 24px;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #d8e5de;
+  box-shadow:
+    0 5px 25px #10392008,
+    0 1px 4px #10392004;
+}
+.accessArt,
+.setupAside {
+  overflow: hidden;
+  background: linear-gradient(150deg, #e0f4e9, #c5e8e4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  isolation: isolate;
+}
+.artCopy {
+  padding: 48px 39px 24px 42px;
+}
+.artCopy h2 {
+  font-size: 32px;
+  color: #114838;
+  letter-spacing: -0.045em;
+  margin: 18px 0 10px;
+  text-wrap: balance;
+}
+.artCopy p {
+  color: #335549;
+  line-height: 1.56;
+  max-width: 343px;
+}
+.accessArt .landscape,
+.setupAside .landscape {
+  position: relative;
+  align-self: flex-end;
+  height: auto;
+  width: 137%;
+  max-width: none;
+  max-height: none;
+  mask-image: none;
+  margin: 0;
+  flex-shrink: 0;
+}
+.signinPanel {
+  padding: 42px 47px 45px;
+  min-width: 0;
+}
+.signinPanel h1 {
+  font-size: 33px;
+  letter-spacing: -0.042em;
+  margin: 17px 0 6px;
+}
+.signinPanel > p {
+  color: #586d62;
+  font-size: 15px;
+}
+.loginForm.formFields {
+  padding: 26px 0 0;
+  gap: 19px;
+}
+.loginForm label,
+.loginForm .passwordBlock label {
+  font-size: 14px;
+  font-weight: 620;
+  gap: 8px;
+}
+.passwordBlock label {
+  margin-bottom: 8px;
+}
+.authInput {
+  position: relative;
+  min-width: 0;
+}
+.authInput > svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #577266;
+  pointer-events: none;
+}
+.authInput input:not([type="checkbox"]) {
+  height: 46px;
+  padding-left: 42px;
+  font-size: 15px;
+}
+.authInput #password {
+  padding-right: 48px;
+}
+.authInput .reveal {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  color: #4a675a;
+}
+.authInput .reveal:hover {
+  background: #eef6f0;
+}
+.loginForm .signIn {
+  height: 46px;
+  font-size: 15px;
+  margin-top: 3px;
+}
+.loginTip {
+  display: flex;
+  align-items: center;
+  gap: 6px 8px;
+  flex-wrap: wrap;
+  padding: 13px 14px;
+  border-radius: 11px;
+  background: #f0f7f3;
+  color: #3a5a4a;
+  font-size: 13px;
+  margin-top: 19px;
+}
+.loginTip svg {
+  color: var(--brand);
+}
+.loginTip .link {
+  margin-left: auto;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.badLogin {
+  color: #a53426;
+  font-size: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+.badLogin svg {
+  margin-top: 2px;
+}
+.configurePage.container {
+  padding-top: clamp(30px, 6vh, 70px);
+}
+.configurePage .setupMain {
+  padding: 38px;
+}
+.configurePage .setupMain h1 {
+  font-size: 32px;
+}
+.setupAside .artCopy {
+  padding-top: 50px;
+}
+.setupAside h2 {
+  font-size: 26px;
+  margin-top: 0;
+}
+.team .signOut {
+  color: #4b6359;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 10px;
+  font-size: 14px;
+  font-weight: 580;
+  border-radius: 9px;
+}
+.signOut:hover {
+  background: #ecf4ef;
+  color: #114638;
+}
+.team .navRight {
+  gap: 13px;
+}
+.previewBar {
+  position: sticky;
+  z-index: 7;
+  top: 0;
+}
+.previewBar span {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.previewBar .container {
+  min-height: 42px;
+}
+@media (min-width: 781px) and (max-height: 785px) {
+  .accessMain.container,
+  .configurePage.container {
+    padding-top: 28px;
+  }
+  .signinPanel {
+    padding-block: 31px;
+  }
+  .setupMain .formFields {
+    gap: 15px;
+  }
+  .configurePage .setupMain {
+    padding-block: 25px;
+  }
+  .sessionNote {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 1060px) {
+  .signinPanel,
+  .configurePage .setupMain {
+    padding: 34px;
+  }
+  .artCopy {
+    padding: 40px 28px 20px 32px;
+  }
+  .artCopy h2 {
+    font-size: 29px;
+  }
+  .accessMain.container,
+  .configurePage.container {
+    width: calc(100% - 48px);
+  }
+  .accessPanel {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+  .team .brand span {
+    max-width: 23vw;
+  }
+  .team .navRight {
+    gap: 6px;
+  }
+  .emptyPublic .heroContent p {
+    max-width: 360px;
+  }
+}
+@media (max-width: 870px) {
+  .team .signOut span {
+    display: none;
+  }
+  .team .brand span {
+    max-width: 25vw;
+  }
+  .loginTip {
+    padding: 12px;
+  }
+  .artCopy h2 {
+    font-size: 26px;
+  }
+}
+@media (max-width: 780px) {
+  .accessMain.container,
+  .configurePage.container {
+    padding-top: 26px;
+    width: min(540px, calc(100% - 36px));
+  }
+  .accessPanel {
+    grid-template-columns: 1fr;
+  }
+  .signinPanel {
+    order: -1;
+    padding: 27px 29px;
+  }
+  .artCopy,
+  .setupAside .artCopy {
+    padding: 22px 29px 6px;
+  }
+  .artCopy h2,
+  .setupAside h2 {
+    margin: 9px 0 6px;
+    font-size: 23px;
+  }
+  .artCopy p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  .accessArt .landscape,
+  .setupAside .landscape {
+    width: 101%;
+    margin-top: 0;
+  }
+  .configurePage .setupMain {
+    padding: 28px;
+  }
+  .loginForm.formFields {
+    padding-top: 18px;
+  }
+  .waiting {
+    padding: 22px;
+  }
+  .residentGuide {
+    margin-top: 24px;
+  }
+}
+@media (max-width: 680px) {
+  .team .brand span {
+    max-width: 38vw;
+  }
+  .team .navRight {
+    gap: 4px;
+  }
+  .team .signOut,
+  .team .navConfig {
+    width: 36px;
+    height: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+  .resident .headerInner {
+    gap: 0;
+  }
+  .resident .brand span {
+    max-width: 60vw;
+  }
+  .publicLabel {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .emptyPublic .heroContent p {
+    max-width: 96%;
+  }
+  .emptyPublic .hero {
+    min-height: 0;
+  }
+  .waiting {
+    padding: 20px;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .waiting h2 {
+    font-size: 17px;
+  }
+  .waiting p,
+  .faq p {
+    font-size: 14px;
+  }
+  .waitingIcon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+  }
+  .waitingIcon svg {
+    width: 21px;
+  }
+  .residentGuide h2 {
+    font-size: 19px;
+  }
+  .faq summary {
+    padding: 18px;
+    font-size: 14px;
+  }
+  .faq p {
+    padding: 0 18px;
+  }
+}
+@media (max-width: 545px) {
+  .onboarding .brand span {
+    font-size: 17px;
+  }
+  .accessMain.container,
+  .configurePage.container {
+    padding-top: 18px;
+    width: calc(100% - 26px);
+  }
+  .accessPanel {
+    border-radius: 17px;
+  }
+  .signinPanel,
+  .configurePage .setupMain {
+    padding: 23px 19px;
+  }
+  .loginForm.formFields {
+    gap: 15px;
+  }
+  .signinMark {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+  .signinPanel h1,
+  .configurePage .setupMain h1 {
+    margin-top: 11px;
+    font-size: 28px;
+  }
+  .authInput input:not([type="checkbox"]) {
+    font-size: 16px;
+  }
+  .loginTip .link {
+    margin-left: 24px;
+  }
+  .artCopy,
+  .setupAside .artCopy {
+    padding: 21px 19px 10px;
+  }
+  .team .brand span {
+    max-width: 33vw;
+  }
+  .team .publicNav span {
+    display: none;
+  }
+  .team .publicNav.btn {
+    padding: 0 9px;
+  }
+  .team .navRight {
+    gap: 6px;
+  }
+  .publicLabel {
+    font-size: 11.5px;
+  }
+  .resident .brand span {
+    max-width: 49vw;
+  }
+  .publicLabel svg {
+    width: 15px;
+  }
+  .waiting {
+    flex-direction: column;
+    padding: 18px;
+  }
+  .faq summary {
+    padding: 16px;
+  }
+  .residentGuide h2 {
+    font-size: 18px;
+  }
+  .sessionNote {
+    text-align: center;
+  }
+}
+@media (max-width: 360px) {
+  .publicLabel svg {
+    display: none;
+  }
+  .resident .brand span {
+    max-width: 46vw;
+  }
+  .team .navRight {
+    gap: 2px;
+  }
+}
+@media (max-width: 680px) {
+  .team .brand span,
+  .team.onboarding .brand span {
+    max-width: calc(100vw - 180px);
+  }
+  .team .signOut span {
+    display: inline;
+  }
+  .team .signOut {
+    width: auto;
+    height: 40px;
+    padding: 0 4px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  .team.merged .signOut {
+    position: absolute;
+    top: 10px;
+    right: 0;
+  }
+  .team.merged .navRight {
+    width: 100%;
+    height: auto;
+    padding-bottom: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .team.merged .navConfig,
+  .team.merged .btn.publicNav {
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 40px;
+    font-size: 13px;
+    padding: 0 4px;
+  }
+  .team.merged .navConfig {
+    background: #edf6f1;
+  }
+  .team.merged .publicNav span,
+  .team.merged .btn.publicNav svg {
+    display: inline;
+  }
+  .team.merged .btn.publicNav svg {
+    width: 16px;
+  }
+}

@@ -1,0 +1,13 @@
+.env*
+!.env.example
+.vercel
+.next
+node_modules
+*.tsbuildinfo
+next-env.d.ts
+*.log
+coverage/
+test-results/
+__pycache__/
+.local/
+.DS_Store

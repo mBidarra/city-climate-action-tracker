@@ -1,0 +1,8 @@
+.env*
+.local/
+tests/
+test-results/
+node_modules/
+.next/
+.git/
+evals/

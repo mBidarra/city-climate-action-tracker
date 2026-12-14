@@ -1,0 +1,262 @@
+.merged .actionDetailTitle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 25px 0 14px;
+}
+.merged .actionDetailTitle h1 {
+  margin: 0;
+  font-family: DM, sans-serif;
+  font-weight: 650;
+  font-size: 26px;
+}
+.merged .chosenIcon {
+  flex-shrink: 0;
+}
+.merged .progressCaption {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #546b60;
+  font-size: 13px;
+  margin: -2px 0 16px;
+  line-height: 1.5;
+}
+.merged .resetDemo {
+  color: var(--brand);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-left: auto;
+}
+.merged .changeSymbol {
+  font-size: 13px;
+  margin-left: auto;
+  gap: 5px;
+}
+.miniAction {
+  padding: 15px;
+  box-shadow: 0 1px 3px #0d4c3805;
+  border-radius: 14px;
+  border: 1px solid #d7e5de;
+  background: white;
+}
+.miniTitle {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.miniTitle .initiativeIcon {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+}
+.miniTitle .initiativeIcon svg {
+  width: 24px;
+}
+.miniTitle b {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+  font-weight: 660;
+  letter-spacing: -0.025em;
+}
+.miniMeta {
+  display: flex;
+  gap: 6px 9px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.miniMeta .status {
+  font-size: 11px;
+  padding: 3px 7px;
+  gap: 4px;
+}
+.miniMeta .status svg {
+  width: 12px;
+  height: 12px;
+}
+.symbolDialog {
+  width: min(518px, calc(100% - 26px));
+  max-height: calc(100dvh - 36px);
+  border-radius: 20px;
+}
+.symbolDialog::backdrop {
+  background: rgba(20, 45, 37, 0.44);
+  backdrop-filter: blur(2px);
+}
+.symbolDialog .modalhead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: white;
+  padding: 18px 22px 16px;
+}
+.symbolDialog .modalhead h2 {
+  font-size: 21px;
+}
+.symbolDialog .modalhead p {
+  font-size: 13px;
+}
+.symbolGrid {
+  padding: 16px 22px 20px;
+  display: grid;
+  gap: 14px;
+}
+.autoIcon {
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  color: var(--brand);
+}
+.autoIcon > span:first-child {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+}
+.autoIcon > span:nth-child(2) {
+  flex: 1;
+}
+.autoIcon b {
+  display: block;
+  font-size: 14px;
+  font-weight: 660;
+}
+.autoIcon small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 470;
+  color: #486258;
+  line-height: 1.4;
+}
+.iconGroup > div:first-child {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.iconRow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.iconChoice {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: #405950;
+  border: 1px solid #e2ebe7;
+  min-width: 0;
+  background: #fcfdfc;
+  border-radius: 10px;
+  min-height: 62px;
+  font-size: 12px;
+  font-weight: 540;
+  position: relative;
+}
+.iconChoice:hover,
+.autoIcon:hover {
+  background: #eff6f2;
+  border-color: #b0c9bc;
+}
+.iconChoice[aria-pressed="true"],
+.autoIcon[aria-pressed="true"] {
+  color: var(--brand);
+  border: 1px solid #187259;
+  background: #ecf8f0;
+  box-shadow: 0 0 0 0.5px #187259;
+}
+.tileCheck {
+  color: var(--brand);
+  position: absolute;
+  right: 4px;
+  top: 4px;
+}
+@media (max-height: 790px) and (min-width: 520px) {
+  .symbolGrid {
+    gap: 10px;
+    padding-block: 12px 16px;
+  }
+  .iconChoice {
+    min-height: 55px;
+    gap: 4px;
+  }
+  .iconChoice > svg:first-child {
+    height: 20px;
+  }
+  .symbolDialog .modalhead {
+    padding-block: 13px;
+  }
+  .autoIcon {
+    padding-block: 7px;
+  }
+}
+@media (max-width: 535px) {
+  .symbolGrid {
+    padding: 13px;
+    gap: 13px;
+  }
+  .iconRow {
+    gap: 4px;
+  }
+  .iconChoice {
+    font-size: 10.5px;
+    min-height: 61px;
+    letter-spacing: -0.03em;
+  }
+  .iconChoice > svg:first-child {
+    width: 21px;
+  }
+  .symbolDialog .modalhead {
+    padding: 15px;
+  }
+  .autoIcon small {
+    font-size: 12px;
+  }
+  .tileCheck {
+    width: 11px;
+    right: 1px;
+    top: 2px;
+  }
+  .merged .progressCaption {
+    align-items: flex-start;
+  }
+  .merged .progressCaption svg {
+    margin-top: 2px;
+  }
+  .merged .resetDemo {
+    margin-left: 0;
+  }
+  .merged .actionDetailTitle h1 {
+    font-size: 23px;
+  }
+  .miniAction {
+    padding: 12px;
+  }
+}
+@media (max-width: 395px) {
+  .iconRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .iconChoice {
+    font-size: 12px;
+    min-height: 57px;
+  }
+  .merged .changeSymbol {
+    font-size: 12px;
+  }
+  .afterBox .previewLabel {
+    font-size: 13px;
+  }
+}
